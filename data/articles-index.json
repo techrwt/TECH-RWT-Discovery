@@ -69,6 +69,29 @@
   "batch": 274
  },
  {
+  "id": "environment-20261129-delhi-severe-days",
+  "slug": "delhi-aqi-zero-severe-days-november-2026-hourly-peak",
+  "title": "26 नवंबर तक दिल्ली में ‘गंभीर’ दिन शून्य, पर घंटे की रीडिंग 465 तक",
+  "seoTitle": "दिल्ली AQI नवंबर 2026: ‘गंभीर’ दिन शून्य, 465 कैसे?",
+  "category": "Environment",
+  "date": "2026-11-29",
+  "image": "assets/images/delhi-aqi-zero-severe-days-november-2026-hourly-peak.webp",
+  "imageCredit": "",
+  "excerpt": "ETV Bharat की गिनती में 1-26 नवंबर तक दिल्ली का कोई दिन ‘गंभीर’ नहीं रहा, पर IANS के अनुसार 20 नवंबर को घंटे की रीडिंग 465 दर्ज हुई। दोनों आंकड़ों का फ़र्क, एक जगह।",
+  "searchDescription": "दिल्ली AQI नवंबर 2026 में एक भी दिन ‘गंभीर’ नहीं रहा, फिर भी घंटे की रीडिंग 465 दिखी। दैनिक औसत और घंटे के आंकड़े का फ़र्क, तालिकाओं के साथ।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "ETV Bharat: 1-26 नवंबर 2026 में दिल्ली के 12 दिन ‘बहुत खराब’, 14 ‘खराब’ और ‘गंभीर’ एक भी नहीं।",
+   "सबसे ऊंचा दैनिक औसत 6 नवंबर का 382 रहा; CPCB का शहर-स्तर का अंक शाम 4 बजे के 24 घंटे के औसत का है।",
+   "IANS: 20 नवंबर को सुबह 6 बजे दिल्ली का AQI 465 दर्ज हुआ; स्रोत और पैमाना रिपोर्ट में साफ़ नहीं।",
+   "27 नवंबर की एक ही सुबह के लिए तीन स्रोतों में 220, 226 और 239 मिले; समय और स्रोत अलग हैं।",
+   "28 नवंबर, सुबह 9 बजे दिल्ली का AQI 252; Lodhi Road पर 148 और CRRI Mathura Road पर 333 (CPCB)।"
+  ],
+  "batch": 275
+ },
+ {
   "id": "science-20261127-semaglutide-step-young-children",
   "slug": "semaglutide-children-obesity-step-young-nejm-india",
   "title": "167 बच्चों पर semaglutide: BMI 13.5% घटा, 12 से कम में मंज़ूरी नहीं",
