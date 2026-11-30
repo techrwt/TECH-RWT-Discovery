@@ -1,5 +1,74 @@
 [
  {
+  "id": "environment-20261130-tyre-wear-snow-darkening",
+  "slug": "tyre-wear-particles-snow-ice-darkening-black-carbon",
+  "title": "टायर के कणों से बर्फ़ की चमक 0.16% कम (मॉडल), ब्लैक कार्बन का 17.4%",
+  "seoTitle": "टायर के कण और बर्फ़ का पिघलना: Nature अध्ययन",
+  "category": "Environment",
+  "date": "2026-11-30",
+  "image": "assets/images/tyre-wear-particles-snow-ice-darkening-black-carbon.webp",
+  "imageCredit": "",
+  "excerpt": "Nature Climate Change के अध्ययन में टायर घिसने से बने कण बर्फ़ की चमक औसतन 0.16% घटाते दिखे, पर यह मॉडल का नतीजा है। चार भ्रम, अनिश्चितता की पट्टी और हिमालय का सवाल यहां।",
+  "searchDescription": "टायर के कण (tyre wear particles) बर्फ़ की चमक 0.16% घटाते हैं, असर ब्लैक कार्बन का 17.4%। Nature Climate Change के मॉडल की सीमाएं और हिमालय पर सवाल।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "Nature Climate Change (27 नवंबर 2026): टायर-कणों से बर्फ़ की चमक औसतन 0.16 ± 0.12% घटी।",
+   "अध्ययन के अनुसार उनका वैश्विक जोर 0.015 W/m² है, ब्लैक कार्बन का करीब 17.4%।",
+   "कण प्रति द्रव्यमान ब्लैक कार्बन से करीब आधी रोशनी सोखते हैं (550 nm पर)।",
+   "आंकड़े सिमुलेशन से हैं; हिमालय का अलग आंकड़ा सार में नहीं है।",
+   "USGS के Colorado नमूनों में टायर-जैसे कण मिले; अनुमान ब्लैक कार्बन में 10-30% जोड़ का है।"
+  ],
+  "batch": 276
+ },
+ {
+  "id": "innovation-20261130-hzl-iitm-zinc-air-three-wheeler",
+  "slug": "zinc-air-battery-hzl-iit-madras-three-wheeler-prototype",
+  "title": "HZL-IIT मद्रास का थ्रीव्हीलर प्रोटोटाइप: 1 kWh ज़िंक-एयर बैटरी",
+  "seoTitle": "ज़िंक-एयर बैटरी थ्रीव्हीलर: HZL-IIT मद्रास का प्रोटोटाइप",
+  "category": "Innovation",
+  "date": "2026-11-30",
+  "image": "assets/images/zinc-air-battery-hzl-iit-madras-three-wheeler-prototype.webp",
+  "imageCredit": "",
+  "excerpt": "HZL और IIT मद्रास ने लिथियम-आयन के साथ 1 kWh की ज़िंक-एयर बैटरी वाला थ्रीव्हीलर दिखाया। यह प्रोटोटाइप है। तालिका में तुलना, 2022 के दावे का गणित और खुले सवाल।",
+  "searchDescription": "ज़िंक-एयर बैटरी वाला थ्रीव्हीलर प्रोटोटाइप: HZL-IIT मद्रास का दोहरी बैटरी मॉडल, लिथियम-आयन से तुलना, 2022 के लागत-दावे का गणित और सीमाएँ।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "26 नवंबर 2026 की रिपोर्टों के अनुसार HZL और IIT मद्रास ने 1 kWh ज़िंक-एयर बैटरी वाला थ्रीव्हीलर दिखाया।",
+   "ज़िंक-एयर इकाई वाहन की कुल ऊर्जा ज़रूरत का करीब 10% देती है; चरम बिजली लिथियम-आयन संभालती है।",
+   "प्रोटोटाइप में पानी-आधारित, अज्वलनशील इलेक्ट्रोलाइट है; पायलट या उत्पादन की घोषणा नहीं हुई।",
+   "2022 का दावा: ज़िंक-एयर पैक करीब $150 प्रति kWh, लिथियम-आयन $200-250; यह पुराना संस्थागत दावा है।",
+   "रेंज, चक्र-उम्र, रिचार्ज की विधि, लागत और पेटेंट की मंज़ूरी पर सार्वजनिक आँकड़े नहीं हैं।"
+  ],
+  "batch": 277
+ },
+ {
+  "id": "environment-20261130-cold-wave-imd-criteria",
+  "slug": "cold-wave-kaise-ghoshit-hota-hai-imd-criteria-2026",
+  "title": "ठंडी रात कब ‘कोल्ड वेव’ कहलाती है? IMD का पैमाना",
+  "seoTitle": "कोल्ड वेव कैसे घोषित होती है? IMD का पैमाना 2026",
+  "category": "Environment",
+  "date": "2026-11-30",
+  "image": "assets/images/cold-wave-imd-criteria-madhya-pradesh-fog-morning.webp",
+  "imageCredit": "",
+  "excerpt": "6°C की हर ठंडी रात कोल्ड वेव नहीं होती। IMD का पैमाना 10°C की दहलीज़, सामान्य से फ़र्क, 2 स्टेशन और 2 दिन पर टिका है। नवंबर 2026 की मध्य प्रदेश-राजस्थान की रातों के हिसाब के साथ।",
+  "searchDescription": "कोल्ड वेव कैसे घोषित होती है? IMD की 10°C, -4.5°C और 4°C वाली कसौटी, 2 स्टेशन व 2 दिन की शर्त, नवंबर 2026 के कटनी-भोपाल के आंकड़ों के साथ।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "IMD: मैदान में कोल्ड वेव के लिए न्यूनतम तापमान 10°C या कम और सामान्य से 4.5°C से 6.4°C गिरावट चाहिए।",
+   "असली न्यूनतम तापमान 4°C या कम हो तो मैदान में कोल्ड वेव, 2°C या कम पर गंभीर कोल्ड वेव (NCDC)।",
+   "घोषणा के लिए उप-विभाग के कम से कम 2 स्टेशनों पर लगातार 2 दिन कसौटी पूरी होनी चाहिए (IMD FAQ)।",
+   "FPJ (28 नवंबर 2026): कटनी के करौंदी में 6.1°C, दमोह में 6.6°C और भोपाल में 8.6°C दर्ज हुआ।",
+   "ETV Bharat: IMD ने 27-28 नवंबर 2026 को पूर्वी राजस्थान में कोल्ड वेव की चेतावनी दी; सीकर में 5°C।"
+  ],
+  "batch": 278
+ },
+ {
   "id": "science-20261129-b-sync-car-t-brain-tumor-mice",
   "slug": "b-sync-car-t-brain-tumor-dmg-mice-ucsf",
   "title": "2 मॉडल के हर चूहे में ब्रेन ट्यूमर साफ़, इंसानी ट्रायल 2027 में संभव",
