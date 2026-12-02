@@ -1,5 +1,74 @@
 [
  {
+  "id": "innovation-20261202-soket-ai-indiaai-seed",
+  "slug": "soket-ai-27-million-indiaai-seed-round-eka-1",
+  "title": "Soket AI के $27 मिलियन में नकद कितना, GPU कितना?",
+  "seoTitle": "Soket AI फंडिंग: $27M सीड में नकद कितना?",
+  "category": "Innovation",
+  "date": "2026-12-02",
+  "image": "assets/images/soket-ai-27-million-indiaai-seed-round-eka-1.webp",
+  "imageCredit": "",
+  "excerpt": "Soket AI को $27 मिलियन का सीड मिला, अगुवाई IndiaAI Mission की। करीब 72% हिस्सा GPU-स्टोरेज है। 60% निवेश, 40% अनुदान, EKA-1 का चरण और 2027 की योजना, सवाल-जवाब में।",
+  "searchDescription": "Soket AI फंडिंग: $27 मिलियन सीड में नकद, GPU और अनुदान का बंटवारा, EKA-1 का चरण और 2027 की योजना। IndiaAI Mission का भारत पर मतलब पढ़ें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "1 दिसंबर 2026: Soket AI का $27 मिलियन सीड राउंड, अगुवाई IndiaAI Mission की (TechCrunch)।",
+   "सरकारी $21 मिलियन में $17.6 मिलियन कंप्यूटर-समय, $1.8 मिलियन स्टोरेज और $1.6 मिलियन नकद है।",
+   "सरकारी मदद का 60% अगले राउंड पर 30% छूट से इक्विटी में बदलेगा; 40% अनुदान है।",
+   "EKA-1 (26.3 अरब parameter) जारी है, पर फ़ाउंडेशन मॉडल का कोई भुगतान करने वाला ग्राहक नहीं।",
+   "120 अरब का मॉडल 2027 की पहली तिमाही में, 1 ट्रिलियन का 2027 की दूसरी छमाही में लक्षित है।"
+  ],
+  "batch": 282
+ },
+ {
+  "id": "technology-20261202-amazon-ergo-open-weights",
+  "slug": "amazon-ergo-open-weights-model-trainium3sr-india",
+  "title": "Amazon Ergo के वज़न खुले हैं, पर 2,200 टोकन/सेकंड कंपनी के चिप पर",
+  "seoTitle": "Amazon Ergo ओपन-वेट्स मॉडल: बेंचमार्क और रफ़्तार का सच",
+  "category": "Technology & Future Tech",
+  "date": "2026-12-02",
+  "image": "assets/img/amazon-ergo-open-weights-model-trainium3sr-reinvent.png",
+  "imageCredit": "",
+  "excerpt": "Amazon Ergo के वज़न 1 दिसंबर 2026 को खुले, पर 626 GB का न्यूनतम डाउनलोड, Kimi K3.1 Pro से कई बेंचमार्क में पीछे रहना और सीमित Turbo प्रीव्यू भी सच है। चार भ्रम, तालिका और भारत का हिसाब।",
+  "searchDescription": "Amazon Ergo ओपन-वेट्स मॉडल क्या है? 1.1 ट्रिलियन पैरामीटर, Kimi K3.1 Pro से बेंचमार्क तुलना, 2,200 टोकन/सेकंड की शर्तें और भारत के लिए मतलब।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Amazon ने 1 दिसंबर 2026 को Ergo के वज़न खोले: 1.1 ट्रिलियन पैरामीटर, प्रति टोकन 55 अरब सक्रिय।",
+   "सबसे छोटा रूप 626 GB का है; सिर्फ़ वज़न के लिए 80 GB वाले कम से कम 8 GPU चाहिए (हमारा आकलन)।",
+   "DeepSWE में Ergo 74.2 पर, Kimi K3.1 Pro 77.9 पर; Terminal-Bench 4.0 में 46.2 बनाम 63.3।",
+   "2,200 टोकन/सेकंड वाला Turbo सीमित प्रीव्यू में है; Amazon के अनुसार Trainium3SR करीब 5 गुना तेज़।",
+   "Bedrock पर $1 प्रति दस लाख इनपुट और $3 आउटपुट टोकन; लाइसेंस मुफ़्त, उपयोग-नीति की शर्त पर।"
+  ],
+  "batch": 283
+ },
+ {
+  "id": "innovation-20261202-astrobase-series-a",
+  "slug": "astrobase-75m-series-a-everest-engine-test-pending",
+  "title": "Astrobase के $75M: 800 kN इंजन अभी फुल-स्केल टेस्ट से दूर",
+  "seoTitle": "Astrobase Series A: $75M और Everest इंजन की स्थिति",
+  "category": "Innovation",
+  "date": "2026-12-02",
+  "image": "assets/images/astrobase-75m-series-a-everest-engine-test-pending.webp",
+  "imageCredit": "",
+  "excerpt": "Astrobase ने 30 नवंबर 2026 को Peak XV की अगुवाई में 75 मिलियन डॉलर जुटाए। 800 kN का Everest इंजन अभी फुल-स्केल हॉट-फ़ायर का इंतज़ार कर रहा है, और ग्राहक कोई नहीं।",
+  "searchDescription": "Astrobase का $75M Series A, Peak XV की अगुवाई, 800 kN Everest इंजन की असली स्थिति और 2028-29 के लक्ष्य का हिसाब, स्टेज दर स्टेज।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Astrobase ने 30 नवंबर 2026 को $75M (करीब ₹700 करोड़) का Series A घोषित किया, लीड Peak XV।",
+   "Everest: 800 kN, LOX-मीथेन FFSC इंजन; फुल-स्केल इंटीग्रेटेड हॉट-फ़ायर अभी बाकी है।",
+   "रिकवरी के साथ 3 टन बनाम 8 टन: डिज़ाइन लक्ष्य में पेलोड करीब 63% घटता है।",
+   "पहली ऑर्बिटल उड़ान का लक्ष्य 2028 से शुरुआती 2029 के बीच बताया गया है; कोई ग्राहक साइन नहीं।",
+   "वैल्यूएशन कंपनी ने नहीं बताया; $400-500M के आंकड़े अपुष्ट हैं।"
+  ],
+  "batch": 284
+ },
+ {
   "id": "science-20261201-pet-enzyme-ionic-liquid",
   "slug": "pet-plastic-enzyme-recycling-ionic-liquid-cutinase-kcl",
   "title": "लैब में PET-एंज़ाइम 9.2 गुना तेज़, पर दोबारा इस्तेमाल बाकी",

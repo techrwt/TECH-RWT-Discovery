@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9PS4WX9LXB');
+  // Speed: gtag.js pehle interaction par ya 5 sec baad load hoga (page ki speed block nahi karega)
+  (function(){var l=0;function go(){if(l)return;l=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-9PS4WX9LXB';document.head.appendChild(s);}
+  ['scroll','click','touchstart','keydown','mousemove'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
+  setTimeout(go,5000);})();
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Ergo ओपन-वेट्स मॉडल: बेंचमार्क और रफ़्तार का सच</title>
+  <meta name="description" content="Amazon Ergo ओपन-वेट्स मॉडल क्या है? 1.1 ट्रिलियन पैरामीटर, Kimi K3.1 Pro से बेंचमार्क तुलना, 2,200 टोकन/सेकंड की शर्तें और भारत के लिए मतलब।">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://techrawatdiscovery.sbs/articles/amazon-ergo-open-weights-model-trainium3sr-india.html">
+  <link rel="alternate" type="application/rss+xml" title="TECH RWT Discovery" href="/feed.xml">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="TECH RWT Discovery">
+  <meta property="og:locale" content="hi_IN">
+  <meta property="og:title" content="Amazon Ergo ओपन-वेट्स मॉडल: बेंचमार्क और रफ़्तार का सच">
+  <meta property="og:description" content="Amazon Ergo ओपन-वेट्स मॉडल क्या है? 1.1 ट्रिलियन पैरामीटर, Kimi K3.1 Pro से बेंचमार्क तुलना, 2,200 टोकन/सेकंड की शर्तें और भारत के लिए मतलब।">
+  <meta property="og:url" content="https://techrawatdiscovery.sbs/articles/amazon-ergo-open-weights-model-trainium3sr-india.html">
+  <meta property="og:image" content="https://techrawatdiscovery.sbs/assets/img/amazon-ergo-open-weights-model-trainium3sr-reinvent.png">
+  <meta property="article:published_time" content="2026-12-02">
+  <meta property="article:section" content="Technology &amp; Future Tech">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://techrawatdiscovery.sbs/articles/amazon-ergo-open-weights-model-trainium3sr-india.html"},"headline":"Amazon Ergo के वज़न खुले हैं, पर 2,200 टोकन/सेकंड कंपनी के चिप पर","description":"Amazon Ergo ओपन-वेट्स मॉडल क्या है? 1.1 ट्रिलियन पैरामीटर, Kimi K3.1 Pro से बेंचमार्क तुलना, 2,200 टोकन/सेकंड की शर्तें और भारत के लिए मतलब।","image":["https://techrawatdiscovery.sbs/assets/img/amazon-ergo-open-weights-model-trainium3sr-reinvent.png"],"datePublished":"2026-12-02","dateModified":"2026-12-02","inLanguage":"hi","articleSection":"Technology & Future Tech","author":{"@type":"Organization","name":"TECH RWT Discovery","url":"https://techrawatdiscovery.sbs/"},"publisher":{"@type":"Organization","name":"TECH RWT Discovery","url":"https://techrawatdiscovery.sbs/","logo":{"@type":"ImageObject","url":"https://techrawatdiscovery.sbs/assets/images/Favicon.png"}},"isAccessibleForFree":true},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"होम","item":"https://techrawatdiscovery.sbs/"},{"@type":"ListItem","position":2,"name":"Technology & Future Tech","item":"https://techrawatdiscovery.sbs/pages/technology.html"},{"@type":"ListItem","position":3,"name":"Amazon Ergo के वज़न खुले हैं, पर 2,200 टोकन/सेकंड कंपनी के चिप पर","item":"https://techrawatdiscovery.sbs/articles/amazon-ergo-open-weights-model-trainium3sr-india.html"}]}]</script>
+
+  <style>:root{--primary:#0f172a;--accent:#2563eb;--accent-2:#0ea5e9;--accent-hover:#1d4ed8;--bg-color:#f4f7fb;--card-bg:#ffffff;--text-main:#1e293b;--text-muted:#526074;--border-color:#e2e8f0;--header-bg:rgba(255,255,255,0.9);--footer-bg:#0b1220;--footer-text:#cbd5e1;--max-width:1200px;--radius:14px;--transition:all 0.25s ease;--shadow-sm:0 1px 3px rgba(15,23,42,0.06);--shadow-md:0 10px 25px -8px rgba(15,23,42,0.12);--shadow-lg:0 20px 35px -10px rgba(15,23,42,0.18);}[data-theme="dark"]{--primary:#f8fafc;--accent:#3b82f6;--accent-2:#38bdf8;--accent-hover:#60a5fa;--bg-color:#060a14;--card-bg:#111827;--text-main:#f1f5f9;--text-muted:#94a3b8;--border-color:#1f2937;--header-bg:rgba(17,24,39,0.85);--footer-bg:#05070d;--footer-text:#94a3b8;}*{box-sizing:border-box;margin:0;padding:0;}html{scroll-behavior:smooth;}body{font-family:'Noto Sans Devanagari','Inter',system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background-color:var(--bg-color);background-image:radial-gradient(circle at 10% 0%,rgba(37,99,235,0.07) 0%,transparent 45%),radial-gradient(circle at 90% 100%,rgba(14,165,233,0.06) 0%,transparent 45%);background-attachment:fixed;color:var(--text-main);line-height:1.7;transition:background-color 0.3s ease,color 0.3s ease;}a{color:inherit;text-decoration:none;}ul{list-style:none;}img{max-width:100%;height:auto;display:block;}.container{max-width:var(--max-width);margin:0 auto;padding:0 20px;}header{background-color:var(--header-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border-color);position:sticky;top:0;z-index:1000;padding:12px 0;transition:var(--transition);}header .container{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;}.logo-area a{display:inline-flex;align-items:center;max-width:230px;}.logo-area img{width:100%;height:auto;}nav{flex:1;display:flex;justify-content:center;}.nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;}.nav-links a{font-weight:600;font-size:0.95rem;color:var(--text-main);padding:6px 2px;border-bottom:2px solid transparent;transition:var(--transition);}.nav-links a:hover,.nav-links a.active{color:var(--accent);border-bottom-color:var(--accent);}.nav-actions{display:flex;gap:8px;align-items:center;}.theme-toggle,.search-toggle{background:none;border:1px solid var(--border-color);color:var(--text-main);width:38px;height:38px;border-radius:10px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.05rem;transition:var(--transition);}.theme-toggle:hover,.search-toggle:hover{background-color:var(--border-color);}.hamburger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;}.hamburger span{display:block;width:24px;height:2.5px;background-color:var(--text-main);border-radius:2px;}.hero-section{padding:28px 0 8px;}.hero-section img{width:100%;border-radius:var(--radius);box-shadow:var(--shadow-sm);}.section-title{font-size:1.6rem;font-weight:800;letter-spacing:-0.3px;text-align:center;margin:20px 0 12px;}.site-intro{max-width:880px;margin:0 auto 24px;text-align:center;line-height:1.9;color:var(--text-muted);font-size:0.98rem;}.site-intro a{color:var(--accent);font-weight:600;}.site-intro a:hover{text-decoration:underline;}.category-filter{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 14px;margin-bottom:26px;}.cat-btn{background-color:var(--card-bg);border:1px solid var(--border-color);color:var(--text-main);padding:9px 20px;border-radius:50px;font-size:0.9rem;font-weight:600;cursor:pointer;white-space:nowrap;transition:var(--transition);}.cat-btn:hover{border-color:var(--accent);color:var(--accent);}.cat-btn.active{background:linear-gradient(135deg,var(--accent-2) 0%,var(--accent) 100%);color:#ffffff;border-color:transparent;box-shadow:0 6px 16px rgba(37,99,235,0.3);}section > .section-title{text-align:left;border-left:4px solid var(--accent);padding-left:14px;font-size:1.35rem;}.articles-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin-bottom:50px;}.article-card{background-color:var(--card-bg);border:1px solid var(--border-color);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform 0.35s cubic-bezier(0.165,0.84,0.44,1),box-shadow 0.35s ease,border-color 0.35s ease;}.article-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--accent);}.card-img-wrapper{aspect-ratio:16 / 9;background-color:var(--border-color);overflow:hidden;}.card-img-wrapper img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s ease;}.article-card:hover .card-img-wrapper img{transform:scale(1.05);}.card-content{padding:18px 20px 20px;display:flex;flex-direction:column;flex-grow:1;}.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;color:var(--text-muted);margin-bottom:10px;}.card-category{background-color:rgba(37,99,235,0.1);color:#1e40af;padding:3px 10px;border-radius:6px;font-weight:700;}[data-theme="dark"] .card-category{color:var(--accent-2);}.card-title{font-size:1.1rem;font-weight:700;margin-bottom:8px;line-height:1.45;}.card-title a:hover{color:var(--accent);}.card-excerpt{font-size:0.9rem;color:var(--text-muted);margin-bottom:16px;flex-grow:1;}.read-more{font-size:0.88rem;font-weight:700;color:var(--accent);display:inline-flex;align-items:center;gap:5px;transition:var(--transition);}.read-more:hover{color:var(--accent-hover);gap:8px;}footer{background:var(--footer-bg);color:var(--footer-text);padding:56px 0 22px;margin-top:60px;}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:36px;}.footer-col h3{color:#ffffff;font-size:1.05rem;font-weight:700;margin-bottom:16px;padding-bottom:6px;border-bottom:2px solid var(--accent);display:inline-block;}.footer-col p{font-size:0.9rem;line-height:1.7;margin-bottom:14px;color:var(--footer-text);}.footer-col ul li{margin-bottom:10px;}.footer-col ul li a{font-size:0.9rem;color:var(--footer-text);transition:var(--transition);}.footer-col ul li a:hover{color:var(--accent-2);padding-left:4px;}.footer-bottom{text-align:center;padding-top:20px;border-top:1px solid rgba(255,255,255,0.08);font-size:0.85rem;color:#64748b;}.welcome-screen{position:fixed;inset:0;z-index:9999;background:var(--bg-color);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;transition:opacity 0.6s ease,visibility 0.6s ease;}.welcome-screen.hide{opacity:0;visibility:hidden;pointer-events:none;}.welcome-robot{font-size:4.5rem;animation:welcome-float 2s ease-in-out infinite;}@keyframes welcome-float{0%,100%{transform:translateY(0);}50%{transform:translateY(-14px);}}.welcome-text{font-size:1.3rem;font-weight:700;color:var(--text-main);min-height:2rem;text-align:center;padding:0 20px;}.typing-cursor{display:inline-block;animation:welcome-blink 0.8s steps(1) infinite;font-weight:400;}@keyframes welcome-blink{0%,50%{opacity:1;}51%,100%{opacity:0;}}body.welcome-active{overflow:hidden;}@media (max-width:900px){.hamburger{display:flex;}nav{order:3;flex:0 0 100%;}.nav-links{display:none;position:absolute;top:100%;left:0;width:100%;background-color:var(--card-bg);flex-direction:column;align-items:flex-start;padding:18px 20px;border-bottom:1px solid var(--border-color);box-shadow:var(--shadow-md);}.nav-links.active{display:flex;}.nav-links a{display:block;width:100%;padding:10px 0;border-bottom:1px solid var(--border-color);}.footer-grid{grid-template-columns:1fr 1fr;}}@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}.section-title{font-size:1.3rem;}}</style>
+  <link rel="icon" type="image/png" href="/assets/images/Favicon.png">
+  <style>
+    .article-container { max-width: 800px; margin: 40px auto; background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 16px; padding: 40px; box-shadow: 0 4px 20px rgba(0,0,0,0.03); }
+    .article-header { margin-bottom: 30px; }
+    .article-category-date { display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem; color: var(--text-muted); margin-bottom: 15px; }
+    .article-title { font-size: 2.3rem; font-weight: 800; line-height: 1.3; margin-bottom: 20px; color: var(--text-main); }
+    .article-featured-image { width: 100%; height: auto !important; max-height: none !important; object-fit: contain !important; display: block; border-radius: 12px; margin-bottom: 30px; background-color: var(--border-color); }
+    .article-body { font-size: 1.1rem; line-height: 1.8; color: var(--text-main); }
+    .article-body p { margin-bottom: 20px; }
+    .article-body h2 { font-size: 1.7rem; margin: 34px 0 15px 0; color: var(--text-main); }
+    .article-body h3 { font-size: 1.5rem; margin: 30px 0 15px 0; color: var(--text-main); }
+    .article-body ul { margin-bottom: 20px; padding-left: 20px; list-style-type: disc; }
+    .article-body li { margin-bottom: 8px; }
+    .img-credit { font-size: 0.8rem; color: var(--text-muted); margin: -22px 0 26px 0; }
+    .key-points { background: var(--bg-color, rgba(37,99,235,0.06)); border: 1px solid var(--border-color); border-left: 5px solid var(--accent, #2563eb); border-radius: 10px; padding: 18px 22px; margin-bottom: 30px; }
+    .key-points-title { font-size: 1.15rem; font-weight: 800; margin-bottom: 10px; color: var(--text-main); }
+    .key-points ul { margin: 0; padding-left: 20px; list-style-type: disc; }
+    .key-points li { margin-bottom: 8px; line-height: 1.6; color: var(--text-main); }
+    .article-body table { width: 100%; border-collapse: collapse; margin: 20px 0; display: block; overflow-x: auto; }
+    .article-body th, .article-body td { border: 1px solid var(--border-color); padding: 8px 12px; text-align: left; }
+    .article-body th { background: var(--border-color); }
+    .related { margin-top: 40px; padding-top: 25px; border-top: 1px solid var(--border-color); }
+    .related h2 { font-size: 1.3rem; margin-bottom: 12px; }
+    .related li { margin-bottom: 8px; }
+    .related a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .related a:hover { opacity: 0.8; }
+    .back-home { display: inline-block; margin-top: 30px; font-weight: 600; color: var(--accent); }
+    @media (max-width: 768px) {
+      .article-container { padding: 20px; margin: 20px 10px; }
+      .article-title { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-container">
+      <div class="logo-area">
+        <a href="/" class="logo-text">TECH RWT Discovery</a>
+        <span class="logo-tagline">विज्ञान और भविष्य की तकनीक</span>
+      </div>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="/">होम</a></li>
+          <li><a href="/pages/science.html">Science</a></li>
+          <li><a href="/pages/space.html">Space &amp; ISRO</a></li>
+          <li><a href="/pages/technology.html">Technology</a></li>
+          <li><a href="/pages/environment.html">Environment</a></li>
+          <li><a href="/pages/innovation.html">Innovation</a></li>
+          <li><a href="/pages/about.html">हमारे बारे में</a></li>
+          <li><a href="/pages/contact.html">संपर्क</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="search-toggle" onclick="window.location.href='/pages/search.html'" title="खोजें">🔍</button>
+        <button class="theme-toggle" id="themeToggle" title="Theme Toggle">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="article-container">
+      <div class="article-header">
+        <div class="article-category-date">
+          <a class="card-category" href="/pages/technology.html">Technology &amp; Future Tech</a>
+          <time datetime="2026-12-02">प्रकाशित तिथि: 2026-12-02</time>
+        </div>
+        <h1 class="article-title">Amazon Ergo के वज़न खुले हैं, पर 2,200 टोकन/सेकंड कंपनी के चिप पर</h1>
+      </div>
+      <img src="/assets/img/amazon-ergo-open-weights-model-trainium3sr-reinvent.png" alt="Amazon Ergo के वज़न खुले हैं, पर 2,200 टोकन/सेकंड कंपनी के चिप पर" class="article-featured-image" fetchpriority="high" decoding="async" onerror="this.src='/assets/images/sample-space.jpg'">
+      
+      <div class="key-points"><div class="key-points-title">मुख्य बिंदु</div><ul><li>Amazon ने 1 दिसंबर 2026 को Ergo के वज़न खोले: 1.1 ट्रिलियन पैरामीटर, प्रति टोकन 55 अरब सक्रिय।</li><li>सबसे छोटा रूप 626 GB का है; सिर्फ़ वज़न के लिए 80 GB वाले कम से कम 8 GPU चाहिए (हमारा आकलन)।</li><li>DeepSWE में Ergo 74.2 पर, Kimi K3.1 Pro 77.9 पर; Terminal-Bench 4.0 में 46.2 बनाम 63.3।</li><li>2,200 टोकन/सेकंड वाला Turbo सीमित प्रीव्यू में है; Amazon के अनुसार Trainium3SR करीब 5 गुना तेज़।</li><li>Bedrock पर $1 प्रति दस लाख इनपुट और $3 आउटपुट टोकन; लाइसेंस मुफ़्त, उपयोग-नीति की शर्त पर।</li></ul></div>
+      <div class="article-body">
+        <p>Amazon Ergo एक ओपन-वेट्स (open-weights) मॉडल है, यानी उसके प्रशिक्षित पैरामीटर कोई भी डाउनलोड कर सकता है। पर 'खुला' का मतलब हल्का नहीं है, और अव्वल या सबसे तेज़ होना भी इससे तय नहीं होता। Amazon ने इसे 1 दिसंबर 2026 को लास वेगास में AWS re:Invent में पेश किया। इस मॉडल को लेकर चार धारणाएँ चल रही हैं, और चारों को आँकड़ों पर परखना ज़रूरी है।</p><h2>पहला भ्रम: खुला है, तो हल्का भी होगा</h2><p>Hugging Face पर मॉडल कार्ड के अनुसार Ergo 1.1 ट्रिलियन पैरामीटर का mixture-of-experts मॉडल है। हर टोकन पर 55 अरब पैरामीटर सक्रिय रहते हैं। संदर्भ-खिड़की 10 लाख टोकन की है और अधिकतम आउटपुट 128K टोकन का। मॉडल अभी सिर्फ़ टेक्स्ट पढ़ता है, तस्वीरें नहीं।</p><p>वज़न तीन रूपों में डाउनलोड के लिए रखे गए हैं:</p><ul><li>MXFP4 रूप: 626 GB</li><li>MXFP8 रूप: 1.17 TB</li><li>BF16 रूप: 2.22 TB</li></ul><p>हमारा आकलन: सबसे छोटे रूप का 626 GB भी 80 GB वाले GPU पर बाँटा जाए तो कम से कम 8 कार्ड चाहिए। यह सिर्फ़ वज़न का हिसाब है। बातचीत की याददाश्त (KV cache) अलग मेमोरी लेती है। सक्रिय हिस्सा कुल का करीब 5% है (55 को 1,100 से भाग देने पर), पर सारे विशेषज्ञ (experts) मेमोरी में रखने पड़ते हैं।</p><p>हार्डवेयर का यही सवाल <a href="/articles/meta-muse-spark-open-weights-mac-studio-india.html">Meta के Muse Spark Open</a> के वज़न खुलने पर भी उठा था। यानी खुले वज़न पहुँच की संभावना देते हैं, पहुँच की गारंटी नहीं।</p><h2>दूसरा भ्रम, और तालिका के चार आँकड़े</h2><p>Amazon का दावा है कि Ergo अमेरिकी ओपन-वेट्स मॉडलों में सातों कोडिंग बेंचमार्क पर पहले स्थान पर है। तुलना किए गए सभी ओपन मॉडलों में उसे पहले या दूसरे स्थान पर बताया गया है। मॉडल कार्ड की तालिका में चीन की Moonshot AI का Kimi K3.1 Pro कई पंक्तियों में आगे दिखता है।</p><table><thead><tr><th>बेंचमार्क (मापदंड)</th><th>Ergo</th><th>Kimi K3.1 Pro</th></tr></thead><tbody><tr><td>DeepSWE (pass@1)</td><td>74.2</td><td>77.9</td></tr><tr><td>FrontierSWE v2 (स्कोर)</td><td>31.5</td><td>29.3</td></tr><tr><td>Terminal-Bench 4.0 (pass@1)</td><td>46.2</td><td>63.3</td></tr><tr><td>Terminal-Bench Science 0.1 (pass@1)</td><td>21.3</td><td>35.7</td></tr></tbody></table><p>FrontierSWE v2 में Ergo आगे है। बाकी तीन में Kimi आगे है, और Terminal-Bench 4.0 में अंतर करीब 17 अंक का है। चारों पंक्तियों के आँकड़ों पर कार्ड में † का निशान नहीं है, यानी ये Amazon के अपने रन हैं। कार्ड के इस हिस्से में यह दर्ज नहीं कि हर रन किस हार्डवेयर पर चला।</p><p>तीन बेंचमार्क Amazon के आंतरिक FMR-Bench के हैं। उनमें AI SWE पर Ergo का स्कोर 65.4 है और Kimi का 58.6। Matt Wood ने GeekWire से कहा कि कंपनी को हर सार्वजनिक बेंचमार्क में पहले स्थान की ज़रूरत नहीं लगती। उनका ज़ोर अपने निजी परीक्षणों पर रहा।</p><p>बंद मॉडलों से तुलना पर Amazon का कहना है कि होल्ड-आउट परीक्षणों में Ergo पिछली पीढ़ी के GPT-5.5 और Opus 4.8 से आगे है। मॉडल कार्ड खुद मानता है कि पहली कोशिश की सटीकता में वह सबसे मज़बूत बंद मॉडलों से पीछे है।</p><h2>तीसरा भ्रम: 2,200 टोकन/सेकंड सबके लिए</h2><p>Bedrock पर Ergo 400 से ज़्यादा आउटपुट टोकन प्रति सेकंड देता है। 2,200 टोकन/सेकंड वाला Turbo मोड सीमित प्रीव्यू में है। मॉडल कार्ड के अनुसार उसकी कीमत बाद में घोषित होगी।</p><p>Turbo जिस Trainium3SR सिस्टम पर चलता है, उसे Amazon अपने मौजूदा Trainium3 से करीब पाँच गुना तेज़ बताता है। GeekWire के अनुसार इसमें Trainium3 प्रॉम्प्ट पढ़ता है, जबकि नए चिप पूरा मॉडल अपनी SRAM में रखकर जवाब लिखते हैं। यह तरीका नया नहीं है। GeekWire के मुताबिक Groq और Cerebras के कारोबार इसी पर टिके हैं, और <a href="/articles/cerebras-cs-4-ai-inference-kaise-kaam-karta-hai.html">Cerebras की वेफ़र-स्केल चिप</a> पर हमारा पिछला लेख इसका एक रूप समझाता है।</p><p>रिलीज़ और उपलब्धता अलग बातें हैं। 1 दिसंबर को वज़न और Bedrock पर मॉडल आ गया। Trainium3SR सीमित प्रीव्यू में है और ज़्यादा क्षमता अगले कुछ महीनों में जुड़नी है। पाँच गुना का आँकड़ा Amazon का अपना माप है; GeekWire की रिपोर्ट में किसी स्वतंत्र परीक्षक का ज़िक्र नहीं है।</p><p>Wood के अनुसार Ergo दूसरे हार्डवेयर पर भी चलेगा, पर आम GPU पर उन रफ़्तारों पर नहीं। Trainium3 को AWS के बाहर के ग्राहकों के लिए 2027 में उपलब्ध कराने की योजना है।</p><h2>चौथा भ्रम: मुफ़्त वज़न, यानी मुफ़्त काम</h2><p>Amazon Ergo Open-Weights License मुफ़्त है। मॉडल कार्ड के अनुसार उसे चलाने, फ़ाइन-ट्यून करने, बदलने और दोबारा बाँटने की छूट है, व्यावसायिक उत्पादों में भी। शर्त यह है कि उपयोग-नीति (acceptable use policy) का पालन हो।</p><p>चलाने का खर्च अलग है। Bedrock पर कीमत $1 प्रति दस लाख इनपुट टोकन है, $0.03 कैश्ड इनपुट पर और $3 प्रति दस लाख आउटपुट टोकन। DeSantis ने कहा कि यह शुरुआती रियायती दाम नहीं है। अपने सर्वर पर चलाने वालों को मॉडल कार्ड सुरक्षा और रनटाइम डेटा की ज़िम्मेदारी खुद लेने को कहता है।</p><p>GeekWire के अनुसार Ergo उस नई पाइपलाइन का पहला मॉडल है, जो Amazon ने 11 महीने पहले शुरू की। Wood ने कहा कि Nova अब फ्रंटियर मॉडल नहीं रहा, पर Amazon उसे उपलब्ध रखेगा। मॉडल और चिप की टीमें दोनों Peter DeSantis को रिपोर्ट करती हैं।</p><h2>भारतीय टीमों के लिए रुपये का हिसाब</h2><p>खुले वज़न और व्यावसायिक छूट उन कंपनियों के काम आ सकती हैं, जो अपने डेटा पर मॉडल को ट्यून करना और बाहर भेजना नहीं चाहतीं। पर 1.1 ट्रिलियन का आकार छोटे स्टार्टअप के लिए भारी है।</p><p>सीधा गणित: ₹93.44 प्रति डॉलर पर $3 प्रति दस लाख आउटपुट टोकन करीब ₹280 बैठता है। Pratyush Kumar की 22 नवंबर 2026 की घोषणा के अनुसार <a href="/articles/sarvam-105b-1711-price-benchmark-india.html">Sarvam-105B का आउटपुट दाम</a> ₹25 प्रति दस लाख टोकन है, यानी करीब 11 गुना कम। दोनों मॉडलों का आकार और काम अलग है। इसलिए यह गुणक गुणवत्ता की तुलना नहीं, सिर्फ़ खर्च का अंदाज़ा है।</p><p>भाषा का पहलू खुला है। मॉडल कार्ड में भाषा-टैग अंग्रेज़ी है और हिंदी या दूसरी भारतीय भाषाओं के नतीजे दर्ज नहीं हैं। ज्ञान-सीमा जून 2026 है।</p><h2>जो अभी पता नहीं, और जिसका इंतज़ार है</h2><ul><li>Ergo Frontier Model Safety Report: मॉडल कार्ड ने इसे आने वाली रिपोर्ट बताया है, तारीख़ नहीं दी।</li><li>Turbo की कीमत: सीमित प्रीव्यू के बाद घोषित होगी।</li><li>भारत में परोसने का क्षेत्र: लॉन्च कवरेज में मुंबई या हैदराबाद क्षेत्र से Ergo मिलने का ज़िक्र नहीं मिला।</li><li>स्वतंत्र परीक्षण: FMR-Bench Amazon का अपना पैमाना है, उसके नतीजे बाहर से दोहराए नहीं गए।</li><li>प्रतिस्पर्धा: GeekWire के अनुसार Nvidia ने उसी दिन Nemotron 4 खुले मॉडल घोषित किए, पहला 2027 की शुरुआत में आना है।</li></ul><p>अगले ठोस पड़ाव दो हैं: सुरक्षा रिपोर्ट का प्रकाशन और Turbo की कीमत। दोनों की तारीख़ Amazon ने नहीं बताई है। तब तक Ergo का आकलन उसके अपने आँकड़ों और खुले वज़न पर बाहरी टीमों के पहले परीक्षणों के बीच अटका रहेगा।</p><p><strong>स्रोत:</strong> Amazon लॉन्च ब्लॉग, Hugging Face मॉडल कार्ड, GeekWire, ITPro</p>
+      </div>
+      <section class="related"><h2>और पढ़ें</h2><ul><li><a href="/articles/nvidia-gr00t-2-robot-learning-human-video-95-percent.html">क्या इंसानी वीडियो से रोबोट सीख सकता है? GR00T 2 के 95% का सच</a></li><li><a href="/articles/patram-1-5-bharatgen-document-ai-model-india.html">Patram 1.5 उलझे फ़ॉर्म पढ़ने को बना, भाषा का दायरा फिर भी सीमित</a></li><li><a href="/articles/sarvam-105b-1711-price-benchmark-india.html">Sarvam का मॉडल ₹25 में, पर क्या Gemini से 5 गुना सस्ता है?</a></li><li><a href="/articles/optimizely-supply-chain-attack-178-orgs-polyfill-compare.html">Optimizely: 178 संस्थाओं की साइट पर मालवेयर, पर सेंध एक उत्पाद में</a></li><li><a href="/articles/pet-plastic-enzyme-recycling-ionic-liquid-cutinase-kcl.html">लैब में PET-एंज़ाइम 9.2 गुना तेज़, पर दोबारा इस्तेमाल बाकी</a></li><li><a href="/articles/spacex-starmind-fcc-1-million-orbital-data-center-india.html">10 लाख डेटा-सेंटर उपग्रहों को FCC की आंशिक मंज़ूरी, भारत कहां?</a></li></ul></section>
+      <a href="/" class="back-home">&larr; होम पर वापस जाएं</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>TECH RWT Discovery</h3>
+        <p>जटिल Science और Technology को आसान Hindi में समझने का एक गंभीर मंच।</p>
+      </div>
+      <div class="footer-col">
+        <h3>प्रमुख श्रेणियां</h3>
+        <ul>
+          <li><a href="/pages/science.html">Science</a></li>
+          <li><a href="/pages/space.html">Space &amp; ISRO</a></li>
+          <li><a href="/pages/technology.html">Technology &amp; Future Tech</a></li>
+          <li><a href="/pages/environment.html">Environment</a></li>
+          <li><a href="/pages/innovation.html">Innovation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>त्वरित लिंक्स</h3>
+        <ul>
+          <li><a href="/pages/about.html">हमारे बारे में</a></li>
+          <li><a href="/pages/contact.html">संपर्क करें</a></li>
+          <li><a href="/archive.html">सभी लेख</a></li>
+          <li><a href="/pages/search.html">आर्टिकल खोजें</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>कानूनी जानकारी</h3>
+        <ul>
+          <li><a href="/pages/privacy.html">गोपनीयता नीति</a></li>
+          <li><a href="/pages/disclaimer.html">अस्वीकरण</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 TECH RWT Discovery. सर्वाधिकार सुरक्षित।</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
