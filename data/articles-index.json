@@ -1,5 +1,74 @@
 [
  {
+  "id": "science-20261204-big-five-personality-genes-nature",
+  "slug": "big-five-personality-genes-nature-gwas-1260-variants",
+  "title": "Nature में व्यक्तित्व से जुड़े 1,260 जीन-वेरिएंट मिले",
+  "seoTitle": "व्यक्तित्व और जीन: 1,260 वेरिएंट, Nature GWAS",
+  "category": "Science",
+  "date": "2026-12-04",
+  "image": "assets/images/big-five-personality-genes-nature-gwas-1260-variants.webp",
+  "imageCredit": "",
+  "excerpt": "Nature के 2 सितंबर 2026 के पेपर में 46 समूहों के लाखों लोगों के DNA से व्यक्तित्व के 1,260 जीन-वेरिएंट मिले। GWAS के पाँच कदम, पहले बनाम अब की तालिका और भारत का सवाल।",
+  "searchDescription": "व्यक्तित्व और जीन का रिश्ता: Nature के GWAS में 1,260 वेरिएंट मिले, पर सामान्य जीन 5-9% ही समझाते हैं। तरीका, सीमाएँ और भारत का पहलू पढ़ें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Nature (2 सितंबर 2026): 46 समूहों के 6.1 से 11.4 लाख लोगों में व्यक्तित्व के 1,260 वेरिएंट मिले।",
+   "इनमें 824 नए हैं; conscientiousness के जीन-स्थान 3 से बढ़कर 131 हुए (Nature)।",
+   "सामान्य वेरिएंट हर गुण का 4.8% से 9.3% समझाते हैं; जुड़वाँ अध्ययन 40-60% देते हैं।",
+   "जुड़वाँ जोड़ों में अनुमान 96% बना रहा, यानी पारिवारिक मिलावट कम; व्यक्ति की भविष्यवाणी फिर भी नहीं।",
+   "पेपर की श्रेणियाँ यूरोपीय-जैसे और अफ़्रीकी-जैसे जीनोम की हैं; भारतीय वंश की अलग गिनती नहीं।"
+  ],
+  "batch": 285
+ },
+ {
+  "id": "technology-20261204-anthropic-ml-kem-pqc",
+  "slug": "anthropic-ml-kem-quantum-algorithm-pqc-india",
+  "title": "क्या ML-KEM टूट गया? Anthropic के क्वांटम एल्गोरिद्म का सच",
+  "seoTitle": "ML-KEM सुरक्षित है? Anthropic के क्वांटम हमले का सच",
+  "category": "Technology & Future Tech",
+  "date": "2026-12-04",
+  "image": "assets/images/anthropic-ml-kem-quantum-algorithm-pqc-india.webp",
+  "imageCredit": "",
+  "excerpt": "Anthropic के अनुसार उसके अप्रकाशित मॉडलों ने ML-KEM और ML-DSA की गणित पर नया क्वांटम एल्गोरिद्म खोजा। स्वतंत्र समूह CIRG इसे 'गैलेक्टिक' पैमाने का मानता है; भारत की DST समयसीमा 2029 और 2033 है।",
+  "searchDescription": "ML-KEM पर Anthropic का क्वांटम एल्गोरिद्म क्या है? 21 क्रिप्टोग्राफरों के आकलन में आज खतरा नहीं, पर माइग्रेशन जारी रहे। DST की 2029 और 2033 की समयसीमा भी।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Anthropic ने 30 नवंबर 2026 को जालक-क्रिप्टोग्राफी पर चार सैद्धांतिक पेपर और मशीन-जाँचे प्रूफ़ जारी किए।",
+   "21 क्रिप्टोग्राफरों के समूह CIRG के अनुसार हमला आज के ML-KEM और ML-DSA पर 'गैलेक्टिक' पैमाने का है।",
+   "दोनों मानक ring degree 256 पर स्थिर रहकर rank बढ़ाते हैं; एल्गोरिद्म की बढ़त degree बढ़ने पर उभरती है।",
+   "चारों पेपर RSA पर नहीं हैं; CIRG और Anthropic दोनों पोस्ट-क्वांटम माइग्रेशन जारी रखने को कहते हैं।",
+   "DST की रिपोर्ट के अनुसार Critical Information Infrastructure के लिए 2029 और उद्यमों के लिए 2033 का लक्ष्य है।"
+  ],
+  "batch": 286
+ },
+ {
+  "id": "space-20261204-isro-17-launch-target-2026-27",
+  "slug": "isro-17-launch-target-2026-27-only-two-launches",
+  "title": "ISRO का लक्ष्य 17 उड़ानों का, पर 4 दिसंबर तक पूरी हुईं सिर्फ़ 2",
+  "seoTitle": "ISRO लॉन्च लक्ष्य 2026-27: 17 में सिर्फ़ 2 उड़ानें पूरी",
+  "category": "Space & ISRO",
+  "date": "2026-12-04",
+  "image": "assets/images/isro-launch-target-2026-27-gslv-sriharikota-launch-pad.webp",
+  "imageCredit": "",
+  "excerpt": "ISRO की योजना-तालिका में 2026-27 के लिए 17 उड़ानें हैं, पर 4 दिसंबर 2026 तक दो ही हुई हैं। योजना बनाम उपलब्धि की तालिका, PSLV, SSLV और गगनयान की तारीख़ों का हाल और भारत पर असर।",
+  "searchDescription": "ISRO लॉन्च लक्ष्य 2026-27: 17 उड़ानों की योजना, 4 दिसंबर तक सिर्फ़ 2 पूरी। रॉकेट-वार तालिका, PSLV, SSLV और गगनयान की स्थिति और भारत पर असर।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "ISRO वार्षिक रिपोर्ट 2025-26 की तालिका में 2026-27 की रॉकेट-पंक्तियों का जोड़ 17 है (हमारा जोड़)।",
+   "Business Today (1 दिसंबर 2026): 2026 की दोनों सफल उड़ानें GSLV की रहीं, EOS-05 और NVS-03।",
+   "Bloomberg के अनुसार PSLV की वापसी का लक्ष्य जनवरी 2027 है; शेड्यूल तय नहीं हुआ।",
+   "चारों चर्चित उड़ानें हो जाएँ तो भी गिनती 6 पर रुकेगी, योजना का करीब 35% (हमारा आकलन)।",
+   "17 तक पहुँचने को 117 दिनों में 15 उड़ानें चाहिए थीं, यानी हर 7.8 दिन पर एक।"
+  ],
+  "batch": 287
+ },
+ {
   "id": "innovation-20261202-soket-ai-indiaai-seed",
   "slug": "soket-ai-27-million-indiaai-seed-round-eka-1",
   "title": "Soket AI के $27 मिलियन में नकद कितना, GPU कितना?",

@@ -7,6 +7,30 @@
     <language>hi</language>
     <atom:link href="https://techrawatdiscovery.sbs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Nature में व्यक्तित्व से जुड़े 1,260 जीन-वेरिएंट मिले</title>
+      <link>https://techrawatdiscovery.sbs/articles/big-five-personality-genes-nature-gwas-1260-variants.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/big-five-personality-genes-nature-gwas-1260-variants.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Science</category>
+      <description>व्यक्तित्व और जीन का रिश्ता: Nature के GWAS में 1,260 वेरिएंट मिले, पर सामान्य जीन 5-9% ही समझाते हैं। तरीका, सीमाएँ और भारत का पहलू पढ़ें।</description>
+    </item>
+    <item>
+      <title>क्या ML-KEM टूट गया? Anthropic के क्वांटम एल्गोरिद्म का सच</title>
+      <link>https://techrawatdiscovery.sbs/articles/anthropic-ml-kem-quantum-algorithm-pqc-india.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/anthropic-ml-kem-quantum-algorithm-pqc-india.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Technology &amp; Future Tech</category>
+      <description>ML-KEM पर Anthropic का क्वांटम एल्गोरिद्म क्या है? 21 क्रिप्टोग्राफरों के आकलन में आज खतरा नहीं, पर माइग्रेशन जारी रहे। DST की 2029 और 2033 की समयसीमा भी।</description>
+    </item>
+    <item>
+      <title>ISRO का लक्ष्य 17 उड़ानों का, पर 4 दिसंबर तक पूरी हुईं सिर्फ़ 2</title>
+      <link>https://techrawatdiscovery.sbs/articles/isro-17-launch-target-2026-27-only-two-launches.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/isro-17-launch-target-2026-27-only-two-launches.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Space &amp; ISRO</category>
+      <description>ISRO लॉन्च लक्ष्य 2026-27: 17 उड़ानों की योजना, 4 दिसंबर तक सिर्फ़ 2 पूरी। रॉकेट-वार तालिका, PSLV, SSLV और गगनयान की स्थिति और भारत पर असर।</description>
+    </item>
+    <item>
       <title>Soket AI के $27 मिलियन में नकद कितना, GPU कितना?</title>
       <link>https://techrawatdiscovery.sbs/articles/soket-ai-27-million-indiaai-seed-round-eka-1.html</link>
       <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/soket-ai-27-million-indiaai-seed-round-eka-1.html</guid>
@@ -221,30 +245,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <category>Space &amp; ISRO</category>
       <description>BepiColombo Mercury की कक्षा में पहुंचा, पर सॉफ़्टवेयर गड़बड़ी से बर्न 77% पर रुका। ESA का ब्योरा, 75 घंटे की कक्षा, मंगलयान से तुलना, 9 दिसंबर की तारीख।</description>
-    </item>
-    <item>
-      <title>क्या AI-पैच की जल्दबाज़ी से थमे सिस्टम? 6 दिन के 8 आउटेज</title>
-      <link>https://techrawatdiscovery.sbs/articles/us-tech-outages-nov-2026-ai-patch-claim-explained.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/us-tech-outages-nov-2026-ai-patch-claim-explained.html</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Technology &amp; Future Tech</category>
-      <description>टेक आउटेज नवंबर 2026: क्या AI-पैच की जल्दबाज़ी वजह थी? Microsoft, Workday, FAA की बताई वजहें, सबूत की सीमा और भारत के लिए CERT-In का सबक पढ़ें।</description>
-    </item>
-    <item>
-      <title>Antalya में कवर डिसीज़न गिरा, पर जस्ट ट्रांज़िशन समेत कई फ़ैसले पास</title>
-      <link>https://techrawatdiscovery.sbs/articles/cop31-no-cover-decision-antalya-pact-india-impact.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/cop31-no-cover-decision-antalya-pact-india-impact.html</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Environment</category>
-      <description>COP31 बिना समझौते खत्म हुआ: Antalya Pact गिरा, पर कुछ फ़ैसले पास हुए। भारत और LMDC का रुख, 305 अरब डॉलर का अनुकूलन-वित्त अंतर और आगे की राह।</description>
-    </item>
-    <item>
-      <title>Atomberg-Voltas JV: ₹200 करोड़ तक पूंजी, पर कंप्रेसर 2028 का लक्ष्य</title>
-      <link>https://techrawatdiscovery.sbs/articles/atomberg-voltas-ac-compressor-jv-india.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/atomberg-voltas-ac-compressor-jv-india.html</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Innovation</category>
-      <description>AC कंप्रेसर JV पर Voltas और Atomberg का समझौता: ₹100 करोड़ प्रति पक्ष, बोर्ड 4:1, उत्पादन 2028 का लक्ष्य। तीन भ्रम और DPIIT की आयात-छूट का हिसाब पढ़ें।</description>
     </item>
   </channel>
 </rss>
