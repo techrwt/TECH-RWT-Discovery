@@ -1,5 +1,74 @@
 [
  {
+  "id": "science-20261207-giant-crane-primigenia-dna",
+  "slug": "extinct-giant-crane-grus-primigenia-common-crane-dna",
+  "title": "'विलुप्त' विशाल क्रेन शायद कॉमन क्रेन ही था, पर आकार घटा क्यों?",
+  "seoTitle": "विलुप्त विशाल क्रेन का राज़: DNA में निकला कॉमन क्रेन",
+  "category": "Science",
+  "date": "2026-12-07",
+  "image": "assets/images/extinct-giant-crane-grus-primigenia-common-crane-dna.webp",
+  "imageCredit": "",
+  "excerpt": "Royal Society Open Science के DNA अध्ययन में 18 हड्डियाँ कॉमन क्रेन निकलीं, यानी विलुप्त विशाल क्रेन शायद अलग प्रजाति नहीं था। पाँच दावों की तालिका, सारस का पहलू और खुले सवाल।",
+  "searchDescription": "विलुप्त विशाल क्रेन (Grus primigenia) पर Royal Society Open Science का DNA अध्ययन: 18 हड्डियाँ कॉमन क्रेन निकलीं। सारस से रिश्ता और सीमाएँ।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Royal Society Open Science (28 अक्टूबर 2026): जाँची गई सभी 18 प्राचीन क्रेन-हड्डियाँ कॉमन क्रेन निकलीं।",
+   "मौजूदा नरों से बड़ी सभी हड्डियाँ नर की थीं; प्राचीन मादाएँ भी मौजूदा मादाओं से बड़ी रहीं।",
+   "सारस और साइबेरियन क्रेन वंशवृक्ष में दूर निकले; ब्रिटेन की अलग उपप्रजाति का दावा भी खारिज।",
+   "मूल (type) हड्डी जाँची नहीं गई, इसलिए लेखक Grus primigenia को 'शायद अमान्य' मानते हैं।",
+   "कद 11वीं सदी के बाद घटा दिखता है; वजह जलवायु या आर्द्रभूमि का सूखना हो सकती है, पर यह अटकल है।"
+  ],
+  "batch": 291
+ },
+ {
+  "id": "space-20261207-gaia-dr4-milky-way-map",
+  "slug": "gaia-dr4-milky-way-map-dormant-black-holes",
+  "title": "Gaia DR4 में 1.5 ट्रिलियन माप: 2.8 अरब पिंड, 26 सुप्त ब्लैक होल",
+  "seoTitle": "Gaia DR4 क्या है: 2.8 अरब पिंड, 26 ब्लैक होल का नक्शा",
+  "category": "Space & ISRO",
+  "date": "2026-12-07",
+  "image": "assets/images/gaia-dr4-milky-way-map-dormant-black-holes.webp",
+  "imageCredit": "",
+  "excerpt": "ESA का Gaia DR4 2 दिसंबर 2026 को जारी हुआ: 1.5 ट्रिलियन माप, 2.8 अरब पिंड और 26 सुप्त ब्लैक होल। पैरालैक्स से दूरी कैसे नपती है, ग्रहों की गिनती कितनी पक्की है और भारत के पाठक क्या करें।",
+  "searchDescription": "Gaia DR4 क्या है और कैसे काम करता है? 1.5 ट्रिलियन माप, पैरालैक्स, 26 सुप्त ब्लैक होल और ग्रहों की गिनती, भारत के पाठकों के लिए एक जगह।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "ESA: Gaia DR4 (2 दिसंबर 2026) में 2.8 अरब पिंडों के 1.5 ट्रिलियन माप हैं।",
+   "डेटा 25 जुलाई 2014 से 20 जनवरी 2020 का है, यानी 66 महीने, मिशन का आधा हिस्सा।",
+   "सुप्त ब्लैक होल 3 से बढ़कर 26 हुए; सबसे भारी करीब 37 सूर्यों के बराबर (ESA)।",
+   "ESA: कई हज़ार संभावित ग्रह; ABC7 ने करीब 8,200 अपुष्ट ग्रह गिनाए।",
+   "DR5 ESA के अनुसार 2030 के अंत से पहले नहीं आएगा; आर्काइव सबके लिए मुफ़्त है।"
+  ],
+  "batch": 292
+ },
+ {
+  "id": "technology-20261207-qwen4-35b-a3b-open-weights",
+  "slug": "qwen4-35b-a3b-open-weights-memory-benchmark-india",
+  "title": "Qwen4-35B-A3B: नाम में 35B, डिस्क पर 56.8B, चलता सिर्फ़ 3B",
+  "seoTitle": "Qwen4-35B-A3B क्या है: 56.8B फ़ाइल, 3B सक्रिय",
+  "category": "Technology & Future Tech",
+  "date": "2026-12-07",
+  "image": "assets/images/qwen4-35b-a3b-open-weights-moe-model-laptop.webp",
+  "imageCredit": "",
+  "excerpt": "Alibaba के Qwen4-35B-A3B में हर टोकन पर 3 अरब पैरामीटर चलते हैं, पर फ़ाइल 56.8 अरब की है। Qwen3.8 से तुलना, मेमोरी की सीढ़ी, स्वतंत्र टेस्ट और भारत का हिसाब।",
+  "searchDescription": "Qwen4-35B-A3B क्या है? 35B नाम, 56.8B फ़ाइल, 3B सक्रिय। Qwen3.8 से तुलना, 24 GB मेमोरी का हिसाब, स्वतंत्र बेंचमार्क और भारतीय डेवलपर के लिए मतलब।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Alibaba ने 4 दिसंबर 2026 को Qwen4-35B-A3B के वज़न Apache 2.0 लाइसेंस पर खोले (मॉडल कार्ड)।",
+   "35B भाषा-पैरामीटर, 3B सक्रिय; n-gram और MTP जोड़ने पर कुल 56.8B, BF16 में करीब 113.68 GB।",
+   "Artificial Analysis Index पर 25 अंक, Qwen3.8-27B के 20 से ऊपर; प्रति कार्य लागत $0.55 बनाम $3.53।",
+   "VentureBeat: संपीड़ित रूप को 18 से 25 GB मेमोरी चाहिए; Frandroid के 128 GB टेस्ट में 82.9/100।",
+   "Frandroid के चार साझा परीक्षणों में बंद मॉडल 99.8 पर, Qwen4 83.2 पर; फ़ासला बना हुआ है।"
+  ],
+  "batch": 293
+ },
+ {
   "id": "science-20261205-bolotana-blue-zone-women-100",
   "slug": "bolotana-sardinia-women-100-years-blue-zone",
   "title": "70 पार की महिलाओं में 100 तक का अनुमान 13.8%, पर 2015-19 में 1.5%",
