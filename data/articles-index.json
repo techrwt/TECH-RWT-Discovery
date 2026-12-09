@@ -1,5 +1,51 @@
 [
  {
+  "id": "innovation-20261209-iit-guwahati-bsf-larvae-food-waste",
+  "slug": "iit-guwahati-bsf-larvae-food-waste-vs-cmfri",
+  "title": "कचरे से चारा-खाद: IIT गुवाहाटी का BSF प्रयोग कितना नया है?",
+  "seoTitle": "BSF लार्वा से कचरा प्रबंधन: IIT गुवाहाटी बनाम CMFRI",
+  "category": "Innovation",
+  "date": "2026-12-09",
+  "image": "assets/images/iit-guwahati-bsf-larvae-food-waste-vs-cmfri.webp",
+  "imageCredit": "",
+  "excerpt": "IIT गुवाहाटी ने सब्ज़ी कचरे से लार्वा और खाद बनाने का नुस्खा बताया, पर CMFRI की तकनीक पर चार स्टार्टअप पहले से काम कर रहे हैं। दोनों की तालिका-तुलना और भारत का हिसाब।",
+  "searchDescription": "BSF लार्वा से कचरा प्रबंधन: IIT गुवाहाटी के प्रयोग और ICAR-CMFRI की चालू तकनीक की तुलना, 45.5% प्रोटीन का सच और भारत में कचरे का हिसाब।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "IIT गुवाहाटी ने सब्ज़ी कचरे, गोबर और बुरादे के मिश्रण को BSF लार्वा से 11 दिन में frass में बदला।",
+   "टीम के अनुसार लार्वा में क्रूड प्रोटीन 45.5% तक रहा; यह प्रकाशित प्रयोगशाला-शोध है।",
+   "PIB: CMFRI की पेटेंट वाली BSF तकनीक पर चार स्टार्टअप व्यावसायिक पैमाने पर चारा बना रहे हैं।",
+   "CMFRI के अनुसार BSF लार्वा में 40-45% प्रोटीन होता है, इसलिए गुवाहाटी का आँकड़ा चौंकाता नहीं।",
+   "PIB: भारत में रोज़ 1.71-1.90 लाख टन ठोस कचरा निकलता है, जिसमें 50-60% जैविक है।"
+  ],
+  "batch": 298
+ },
+ {
+  "id": "environment-20261209-el-nino-attribution-study",
+  "slug": "el-nino-6-5-times-more-likely-attribution-study",
+  "title": "El Niño 6.5 गुना संभव बताया गया (मॉडल), पर दायरा 3.2 से 17.8 का",
+  "seoTitle": "जलवायु परिवर्तन और El Niño: 6.5 गुना संभावना का हिसाब",
+  "category": "Environment",
+  "date": "2026-12-09",
+  "image": "assets/images/el-nino-6-5-times-more-likely-attribution-study.webp",
+  "imageCredit": "",
+  "excerpt": "Melbourne विश्वविद्यालय के अध्ययन के अनुसार जलवायु परिवर्तन ने 2026-27 जैसे El Niño की संभावना 6.5 गुना बढ़ाई, पर दायरा 3.2 से 17.8 गुना का है। तरीका, तालिका, सीमाएँ और भारत की सर्दी।",
+  "searchDescription": "जलवायु परिवर्तन और El Niño: Melbourne अध्ययन में 6.5 गुना संभावना का हिसाब कैसे बना, 3.2 से 17.8 का दायरा, मॉडल की सीमाएँ और भारत के लिए मतलब।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Melbourne विश्वविद्यालय (1 दिसंबर 2026): 2026-27 जैसा El Niño अब 6.5 गुना ज़्यादा संभव, 0.61°C तेज़।",
+   "18 मॉडलों में अनुमान 3.2 से 17.8 गुना; वापसी-अवधि करीब 2,000 से घटकर करीब 300 साल (Sengupta)।",
+   "पूर्वानुमानित शिखर RONI 3.23°C है, 2015-16 के करीब 2.5°C से ऊपर; यह माप नहीं, पूर्वानुमान है।",
+   "Oxford के Leach: मॉडल और माप की दिशा अलग है, इसलिए संख्याओं को चुटकी भर नमक के साथ लें।",
+   "WMO (3 दिसंबर 2026): El Niño फरवरी-अप्रैल 2027 में 90% और मार्च-मई में 80% संभावना से बना रहेगा।"
+  ],
+  "batch": 299
+ },
+ {
   "id": "environment-20261208-november-2026-2c-month",
   "slug": "november-2026-first-month-above-2c-paris-limit-india",
   "title": "नवंबर 2026 शुरुआती आंकड़ों में 2°C पार, क्या पेरिस सीमा टूटी?",
