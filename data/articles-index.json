@@ -1,5 +1,74 @@
 [
  {
+  "id": "science-20261210-bismuth-sulfide-solar",
+  "slug": "bismuth-sulfide-solar-semiconductor-75-percent",
+  "title": "चार्ज-नुकसान लगभग 75% कम: Bismuth sulfide ने टाला सोलर का पुराना बंधन",
+  "seoTitle": "Bismuth Sulfide सोलर सेमीकंडक्टर: 75% कम चार्ज-नुकसान",
+  "category": "Science",
+  "date": "2026-12-10",
+  "image": "assets/images/bismuth-sulfide-solar-semiconductor-75-percent.png",
+  "imageCredit": "",
+  "excerpt": "Nature के अध्ययन में Bismuth sulfide रोशनी मज़बूती से सोखता दिखा, फिर भी चार्ज-नुकसान लगभग 75% कम रहा। 1860 का नियम, silicon से तुलना और भारत के 175 GW सोलर का संदर्भ।",
+  "searchDescription": "Bismuth sulfide सोलर सेमीकंडक्टर: Nature अध्ययन में चार्ज-नुकसान लगभग 75% कम। पुराना नियम क्या था, क्या बदला और भारत के सोलर के लिए मतलब।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Nature (28 अक्टूबर 2026): Bismuth sulfide रोशनी मज़बूती से सोखते हुए चार्ज देर तक बचाता दिखा।",
+   "टीम के अनुमान से कमरे के तापमान पर चार्ज-नुकसान की दर समान अवशोषक पदार्थों से लगभग 75% कम है।",
+   "वजह: पास-पास के direct और indirect रास्ते, जिनमें नीचे वाला चार्ज के लिए अस्थायी 'जलाशय' बनता है।",
+   "यह पतली परतों पर लैब-अध्ययन है; Bi₂S₃ से बने सोलर सेल की दक्षता अभी नहीं मापी गई।",
+   "MNRE: 31 अक्टूबर 2026 तक भारत की सोलर क्षमता 174.547 GW; बदलाव निकट भविष्य में नहीं।"
+  ],
+  "batch": 300
+ },
+ {
+  "id": "space-20261210-vikram1-second-flight-nila-iii",
+  "slug": "vikram-1-second-launch-hex20-nila-iii-ohmspace",
+  "title": "Vikram-1 की दूसरी उड़ान: HEX20 का NILA III और OhmSpace का इंजन",
+  "seoTitle": "Vikram-1 दूसरी उड़ान: NILA III और OhmSpace का इंजन",
+  "category": "Space & ISRO",
+  "date": "2026-12-10",
+  "image": "assets/images/vikram-1-second-launch-hex20-nila-iii-ohmspace.png",
+  "imageCredit": "",
+  "excerpt": "Skyroot ने 19 नवंबर 2026 को Vikram-1 की दूसरी उड़ान के साझेदार बताए: HEX20, Exolaunch और OhmSpace। एक 8U डिब्बे में दो उपग्रह, तारीख़ अभी खुली, भारत के लिए मतलब यहां।",
+  "searchDescription": "Vikram-1 की दूसरी उड़ान में HEX20 का NILA III और OhmSpace का रेज़िस्टोजेट जाएगा। 8U डिप्लॉयर, SpaceX से बदलाव और तारीख़ पर खुले सवाल पढ़ें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "Skyroot ने 19 नवंबर 2026 को Bremen में Vikram-1 की दूसरी उड़ान के तीन साझेदार घोषित किए।",
+   "HEX20 का 4U NILA III और Skyroot का 4U SCOPE एक ही 8U डिप्लॉयर से छोड़े जाएंगे।",
+   "NILA III पर OhmSpace का हाई-टेम्परेचर रेज़िस्टोजेट कक्षा में परखा जाएगा (Analytics India Magazine)।",
+   "HEX20 के सीईओ के अनुसार NILA III पहले SpaceX Transporter पर तय था।",
+   "उड़ान की तारीख़ घोषित नहीं; रिपोर्टों में 2026 का अंत और 2027 दोनों लिखे हैं।"
+  ],
+  "batch": 301
+ },
+ {
+  "id": "innovation-20261210-arkle-vanadium-flow-battery",
+  "slug": "arkle-energy-vanadium-flow-battery-20-crore-seed",
+  "title": "ARKLE को ₹20 करोड़: क्या फ्लो बैटरी रात भर बिजली दे पाएगी?",
+  "seoTitle": "वैनेडियम फ्लो बैटरी: ARKLE के ₹20 करोड़ और भारत",
+  "category": "Innovation",
+  "date": "2026-12-10",
+  "image": "assets/images/arkle-energy-vanadium-flow-battery-20-crore-seed.png",
+  "imageCredit": "",
+  "excerpt": "हैदराबाद की ARKLE Energy को वैनेडियम फ्लो बैटरी के लिए ₹20 करोड़ का सीड मिला। यह बैटरी कैसे चलती है, लिथियम से कहां अलग है और सरकार की 2 GWh वाली खिड़की में कितनी जगह है।",
+  "searchDescription": "वैनेडियम फ्लो बैटरी क्या है? ARKLE Energy के ₹20 करोड़ सीड, 100 MWh कारखाने की योजना, लिथियम से तुलना और VGF की 2 GWh जगह का हिसाब।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "ARKLE Energy ने 8 दिसंबर 2026 को ₹20 करोड़ का सीड जुटाया; अगुवाई Gruhas, सह-अगुवा pi Ventures।",
+   "₹4 करोड़ के प्री-सीड को मिलाकर कंपनी की कुल संस्थागत पूंजी ₹24 करोड़ हुई (Renewable Watch)।",
+   "पैसे से हैदराबाद की सालाना क्षमता 10 MWh से 100 MWh करने और DRDO में बैटरी लगाने की योजना है।",
+   "कंपनी के अनुसार बैटरी 6 से 12 घंटे बिजली देती है और करीब 25 साल चलती है; स्वतंत्र आंकड़े नहीं।",
+   "PIB: ₹14,500 करोड़ की VGF में 2 GWh उभरती तकनीकों के लिए; 100 MWh उसका 5% है (हमारी गणना)।"
+  ],
+  "batch": 302
+ },
+ {
   "id": "innovation-20261209-iit-guwahati-bsf-larvae-food-waste",
   "slug": "iit-guwahati-bsf-larvae-food-waste-vs-cmfri",
   "title": "कचरे से चारा-खाद: IIT गुवाहाटी का BSF प्रयोग कितना नया है?",
