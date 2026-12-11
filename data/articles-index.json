@@ -1,5 +1,97 @@
 [
  {
+  "id": "technology-20261211-rbi-q-safe-pqc",
+  "slug": "rbi-q-safe-post-quantum-cryptography-banks-2029",
+  "title": "क्वांटम कंप्यूटर अभी दूर, पर RBI पैनल चाहता है बैंक 2029 तक तैयार हों",
+  "seoTitle": "पोस्ट-क्वांटम क्रिप्टोग्राफी: RBI पैनल का 2029 रोडमैप",
+  "category": "Technology & Future Tech",
+  "date": "2026-12-11",
+  "image": "assets/images/rbi-q-safe-post-quantum-cryptography-banks-2029.png",
+  "imageCredit": "",
+  "excerpt": "RBI की Q-SAFE समिति ने बैंकों के लिए 2029 तक पोस्ट-क्वांटम क्रिप्टोग्राफी का रोडमैप सुझाया। 80 संस्थानों का सर्वे बताता है कि भारत में तैयारी अभी कितनी पीछे है।",
+  "searchDescription": "पोस्ट-क्वांटम क्रिप्टोग्राफी क्या है, RBI Q-SAFE रिपोर्ट में बैंकों के लिए 2029 का रोडमैप क्या है और UPI ग्राहकों पर इसका क्या असर होगा।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "RBI की Q-SAFE समिति की रिपोर्ट 9 दिसंबर 2026 को जनता की राय के लिए जारी हुई।",
+   "SETU ढांचे में 4 सिद्धांत, 8 स्तंभ और 21 सिफारिशें हैं; पूरा अमल 2029 तक प्रस्तावित।",
+   "RBI सर्वे: 80 में से 56% संस्थानों ने पोस्ट-क्वांटम क्रिप्टोग्राफी की शुरुआत नहीं की।",
+   "84% संस्थानों के पास वेंडर और क्लाउड में लगी क्रिप्टोग्राफी की सूची नहीं है।",
+   "यह सलाह-रिपोर्ट है, बाध्यकारी नियम नहीं; राय भेजने की आखिरी तारीख 22 दिसंबर 2026।"
+  ],
+  "batch": 303
+ },
+ {
+  "id": "environment-20261211-delhi-aqi-130-ventilation-index",
+  "slug": "delhi-aqi-130-ventilation-index-strong-winds-december-2026",
+  "title": "344 से 130: दिल्ली का AQI गिरा, विशेषज्ञ बोले तेज़ हवा",
+  "seoTitle": "दिल्ली AQI 130: 344 से कैसे गिरा, वेंटिलेशन इंडेक्स",
+  "category": "Environment",
+  "date": "2026-12-11",
+  "image": "assets/images/delhi-aqi-130-ventilation-index-strong-winds-december-2026.png",
+  "imageCredit": "",
+  "excerpt": "दिल्ली का 24 घंटे का औसत AQI 6 दिसंबर 2026 को 344 और 8 दिसंबर को 130 रहा। वेंटिलेशन इंडेक्स, तीन भ्रम और स्रोतों की हिस्सेदारी का हिसाब, तालिका के साथ।",
+  "searchDescription": "दिल्ली AQI 344 से 130 पर कैसे आया? तेज़ उत्तर-पश्चिमी हवा, वेंटिलेशन इंडेक्स की 6,000 वाली रेखा और स्रोतों की हिस्सेदारी का हिसाब, तारीख़ों के साथ।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "PTI: 6 दिसंबर 2026 को दिल्ली का औसत AQI 344 था; 8 दिसंबर को 130, 2015 के बाद दिसंबर का सबसे कम।",
+   "दहिया: 7 दिसंबर को हवाई अड्डे पर औसत हवा 14.1 kmph, दिसंबर के पहले आठ दिनों में 11 साल में सबसे ऊंची।",
+   "वेंटिलेशन इंडेक्स 6,000 वर्ग मीटर/सेकंड से नीचे और हवा 10 kmph से कम हो तो बिखराव प्रतिकूल माना जाता है।",
+   "9 दिसंबर को AQI 171 हुआ; 10 दिसंबर सुबह 7:21 बजे 244 दिखा, पर यह 24 घंटे के औसत से अलग रीडिंग है।",
+   "स्रोत-हिस्सेदारी प्रतिशत है, मात्रा नहीं; कचरा जलाने का 20.2% से 10% होना आधी मात्रा नहीं दिखाता।"
+  ],
+  "batch": 304
+ },
+ {
+  "id": "innovation-20261211-atomcrest-plasma-material-inspection",
+  "slug": "atomcrest-cold-plasma-ai-material-inspection-pre-seed",
+  "title": "AtomCrest को ₹10 करोड़ मिले: प्लाज़्मा और AI से सामग्री की जाँच",
+  "seoTitle": "सामग्री जाँच तकनीक: AtomCrest का ₹10 करोड़ प्री-सीड",
+  "category": "Innovation",
+  "date": "2026-12-11",
+  "image": "assets/images/atomcrest-cold-plasma-ai-material-inspection-factory-line.png",
+  "imageCredit": "",
+  "excerpt": "AtomCrest ने ₹10 करोड़ का प्री-सीड जुटाया, पर कोल्ड प्लाज़्मा और AI वाली जाँच अभी लैब प्रोटोटाइप में है। Makr से तुलना, खुले सवाल और भारत का हिसाब यहाँ।",
+  "searchDescription": "सामग्री जाँच तकनीक: AtomCrest को ₹10 करोड़ प्री-सीड मिला। लैब जाँच से फ़र्क, Makr Microsystems से तुलना और जो अभी साबित नहीं हुआ, पढ़ें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "10 दिसंबर 2026: AtomCrest का ₹10 करोड़ (करीब $1.08 मिलियन) का प्री-सीड राउंड सामने आया।",
+   "अगुवाई Speciale Invest की, सह-अगुवाई IIMA Ventures की; यह पहला संस्थागत वेंचर फंड है।",
+   "लक्ष्य: कोल्ड प्लाज़्मा, सेंसिंग और AI से बिना नमूना तोड़े सामग्री की जाँच उत्पादन लाइन पर।",
+   "स्थिति लैब-स्तर का प्रोटोटाइप है; ग्राहक, सटीकता और पेटेंट का ब्योरा सार्वजनिक नहीं।",
+   "Makr Microsystems ने सितंबर 2026 में ₹10.2 करोड़ सीड जुटाए; दोनों की तकनीक अलग है।"
+  ],
+  "batch": 305
+ },
+ {
+  "id": "science-20261211-spirulina-vitamin-b12",
+  "slug": "spirulina-vitamin-b12-light-photobioreactor-india",
+  "title": "क्या रोशनी बदलने से स्पिरुलिना का B12 असली बन सकता है?",
+  "seoTitle": "स्पिरुलिना विटामिन B12: रोशनी से असली B12 कैसे बना",
+  "category": "Science",
+  "date": "2026-12-11",
+  "image": "assets/images/spirulina-vitamin-b12-light-photobioreactor-india.png",
+  "imageCredit": "",
+  "excerpt": "Discover Food के अध्ययन में रोशनी बदलकर उगाए स्पिरुलिना में 98% से ज़्यादा B12 सक्रिय मिला, 1.64 µg/100g। तरीका कदम-दर-कदम, इंसानी परीक्षण की कमी और ICMR-NIN का SAMPADA सर्वे।",
+  "searchDescription": "स्पिरुलिना विटामिन B12: रोशनी बदलकर 98% सक्रिय B12, 1.64 µg/100g। असली बनाम छद्म B12, प्रयोग का तरीका, सीमाएँ और भारत में B12 की कमी।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Discover Food (अगस्त 2024): रोशनी नियंत्रित स्पिरुलिना में 98% से ज़्यादा B12 सक्रिय रूप में मिला।",
+   "छद्म-B12 घटाने के बाद सक्रिय B12 1.64 µg/100g रहा; पेपर के अनुसार गोमांस में 0.7-1.5 µg/100g।",
+   "यह exploratory in vitro अध्ययन है; किसी इंसान को खिलाकर खून में B12 नहीं मापा गया।",
+   "2.4 µg की रोज़ की ज़रूरत के लिए करीब 146 ग्राम सूखा स्पिरुलिना चाहिए (हमारी गणना)।",
+   "ICMR-NIN SAMPADA (2023-25): 66.1% किशोर लड़कों और 63.1% गर्भवती महिलाओं में B12 की कमी।"
+  ],
+  "batch": 306
+ },
+ {
   "id": "science-20261210-bismuth-sulfide-solar",
   "slug": "bismuth-sulfide-solar-semiconductor-75-percent",
   "title": "चार्ज-नुकसान लगभग 75% कम: Bismuth sulfide ने टाला सोलर का पुराना बंधन",
