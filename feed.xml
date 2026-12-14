@@ -7,6 +7,14 @@
     <language>hi</language>
     <atom:link href="https://techrawatdiscovery.sbs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Higgs के दुर्लभ क्षय का सबूत मज़बूत, पर खोज अभी पक्की नहीं</title>
+      <link>https://techrawatdiscovery.sbs/articles/higgs-boson-muon-decay-atlas-evidence-cern.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/higgs-boson-muon-decay-atlas-evidence-cern.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Science</category>
+      <description>Higgs boson के म्यूऑन क्षय पर CERN ATLAS को 4.3 सिग्मा सबूत। सिग्मा का मतलब, 2020 से अब तक का सफ़र, नतीजे की सीमाएँ और भारत की भूमिका।</description>
+    </item>
+    <item>
       <title>क्वांटम कंप्यूटर अभी दूर, पर RBI पैनल चाहता है बैंक 2029 तक तैयार हों</title>
       <link>https://techrawatdiscovery.sbs/articles/rbi-q-safe-post-quantum-cryptography-banks-2029.html</link>
       <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/rbi-q-safe-post-quantum-cryptography-banks-2029.html</guid>
@@ -237,14 +245,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <category>Environment</category>
       <description>टायर के कण (tyre wear particles) बर्फ़ की चमक 0.16% घटाते हैं, असर ब्लैक कार्बन का 17.4%। Nature Climate Change के मॉडल की सीमाएं और हिमालय पर सवाल।</description>
-    </item>
-    <item>
-      <title>HZL-IIT मद्रास का थ्रीव्हीलर प्रोटोटाइप: 1 kWh ज़िंक-एयर बैटरी</title>
-      <link>https://techrawatdiscovery.sbs/articles/zinc-air-battery-hzl-iit-madras-three-wheeler-prototype.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/zinc-air-battery-hzl-iit-madras-three-wheeler-prototype.html</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Innovation</category>
-      <description>ज़िंक-एयर बैटरी वाला थ्रीव्हीलर प्रोटोटाइप: HZL-IIT मद्रास का दोहरी बैटरी मॉडल, लिथियम-आयन से तुलना, 2022 के लागत-दावे का गणित और सीमाएँ।</description>
     </item>
   </channel>
 </rss>

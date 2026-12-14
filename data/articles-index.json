@@ -1,5 +1,28 @@
 [
  {
+  "id": "science-20261214-higgs-muon-decay",
+  "slug": "higgs-boson-muon-decay-atlas-evidence-cern",
+  "title": "Higgs के दुर्लभ क्षय का सबूत मज़बूत, पर खोज अभी पक्की नहीं",
+  "seoTitle": "Higgs Boson म्यूऑन क्षय: ATLAS को 4.3 सिग्मा सबूत",
+  "category": "Science",
+  "date": "2026-12-14",
+  "image": "assets/images/higgs-boson-muon-decay-atlas-evidence-cern.png",
+  "imageCredit": "",
+  "excerpt": "CERN के ATLAS प्रयोग को Higgs boson के दो म्यूऑन में टूटने का 4.3 सिग्मा सबूत मिला। 2020 से अब तक क्या बदला, 5 सिग्मा की कसौटी कितनी दूर है और भारत की जगह कहाँ है।",
+  "searchDescription": "Higgs boson के म्यूऑन क्षय पर CERN ATLAS को 4.3 सिग्मा सबूत। सिग्मा का मतलब, 2020 से अब तक का सफ़र, नतीजे की सीमाएँ और भारत की भूमिका।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "ATLAS ने 8 दिसंबर 2026 को Higgs के दो म्यूऑन में क्षय का 4.3 सिग्मा सबूत बताया।",
+   "Standard Model के अनुसार करीब 5,000 में सिर्फ़ 1 Higgs boson दो म्यूऑन में टूटता है।",
+   "विश्लेषण में Run 3 के 307 fb⁻¹ और Run 2 के 140 fb⁻¹ प्रोटॉन-टक्कर आँकड़े लगे।",
+   "खोज का पैमाना 5 सिग्मा है; नया नतीजा प्रीप्रिंट है, सहकर्मी-समीक्षा बाकी है।",
+   "भारत जनवरी 2017 से CERN का सहयोगी सदस्य है; भारतीय टीमें CMS और ALICE में हैं।"
+  ],
+  "batch": 307
+ },
+ {
   "id": "technology-20261211-rbi-q-safe-pqc",
   "slug": "rbi-q-safe-post-quantum-cryptography-banks-2029",
   "title": "क्वांटम कंप्यूटर अभी दूर, पर RBI पैनल चाहता है बैंक 2029 तक तैयार हों",
