@@ -1,5 +1,97 @@
 [
  {
+  "id": "science-20261217-dhdds-nmn-brain-organoid",
+  "slug": "dhdds-parkinsonism-brain-organoid-nmn-mount-sinai",
+  "title": "6 मरीज़ों में सुधार, पर सबूत शुरुआती: दुर्लभ दिमागी रोग में NMN",
+  "seoTitle": "DHDDS रोग में NMN: मिनी-दिमाग़ मॉडल और 6 मरीज़ों का सच",
+  "category": "Science",
+  "date": "2026-12-17",
+  "image": "assets/images/dhdds-parkinsonism-brain-organoid-nmn-mount-sinai.png",
+  "imageCredit": "",
+  "excerpt": "BRAIN जर्नल में छपे अध्ययन में मरीज़ों की त्वचा-कोशिकाओं से बने दिमागी मॉडल में ऊर्जा और चर्बी की गड़बड़ी दिखी। NMN से सुधार दिखा, पर यह सबूत अभी शुरुआती है।",
+  "searchDescription": "DHDDS से जुड़े दुर्लभ दिमागी रोग पर BRAIN जर्नल का शोध: मरीज़ों की कोशिकाओं से बने ब्रेन मॉडल, NMN का असर और ट्रायल की स्थिति, सीमाओं के साथ।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "15 दिसंबर 2026 को BRAIN जर्नल में Mount Sinai और UMC Utrecht का अध्ययन छपा (DOI 10.1093/brain/awag358)।",
+   "मरीज़ों की त्वचा-कोशिकाओं से बने ब्रेन ऑर्गेनॉइड में ऊर्जा, चर्बी और सहायक कोशिकाओं में गड़बड़ी दिखी।",
+   "ऑर्गेनॉइड में NMN से ऊर्जा-कार्य सुधरा; निगरानी में रहे छह मरीज़ों में भी सुधार दर्ज हुआ।",
+   "छह मरीज़ों का नतीजा बिना placebo वाला है, इसलिए NMN को सुधार का कारण साबित नहीं माना जा सकता।",
+   "NMN की सुरक्षा और सहनशीलता परखने का phase 1 ट्रायल अभी चल रहा है (ClinicalTrials.gov)।"
+  ],
+  "batch": 312
+ },
+ {
+  "id": "space-20261217-metop-sg-b1-weather-satellite",
+  "slug": "metop-sg-b1-weather-satellite-launch-ariane-6-india",
+  "title": "Metop-SG B1 लॉन्च: यूरोप का मौसम उपग्रह, भारत तक असर कितना?",
+  "seoTitle": "Metop-SG B1 मौसम उपग्रह: 17 दिसंबर लॉन्च और भारत पर असर",
+  "category": "Space & ISRO",
+  "date": "2026-12-17",
+  "image": "assets/images/metop-sg-b1-weather-satellite-launch-ariane-6-india.png",
+  "imageCredit": "",
+  "excerpt": "यूरोप का Metop-SG B1 मौसम उपग्रह 17 दिसंबर 2026 की रात Ariane 6 से जाने वाला है। यह तस्वीर से ज़्यादा तापमान, नमी और समुद्री हवा के माप देता है। भारत पर असर वैश्विक मॉडलों के रास्ते से है।",
+  "searchDescription": "Metop-SG B1 मौसम उपग्रह क्या है? Ariane 6 से लॉन्च का समय, तापमान और नमी मापने का तरीका और मौसम मॉडल व भारत पर संभावित असर, सीमाओं के साथ।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "EUMETSAT के अनुसार Metop-SG B1 का लॉन्च Ariane 6 से 17 दिसंबर 2026 की रात (फ्रेंच गयाना समय) प्रस्तावित है।",
+   "भारतीय समय में यह 18 दिसंबर 2026 की सुबह करीब 6:06 बजे होगा (हमारी गणना, UTC 00:36 से)।",
+   "उपग्रह करीब चार टन का है और लगभग 800 किमी ऊंची ध्रुवीय कक्षा में रहेगा; सामान्य जीवनकाल 7.5 साल है।",
+   "तीनों Metop उपग्रहों का हिस्सा ECMWF के इस्तेमाल होने वाले अवलोकनों में करीब 45% रहा है।",
+   "भारत पर असर वैश्विक मौसम मॉडलों के रास्ते से पहुंचेगा; इसका भारतीय आंकड़ा अभी उपलब्ध नहीं है।"
+  ],
+  "batch": 313
+ },
+ {
+  "id": "environment-20261217-cyclone-kaani-india-ditwah",
+  "slug": "cyclone-kaani-imd-maldives-ditwah-comparison-india",
+  "title": "Kaani चक्रवात: भारत से दूर रहा तूफ़ान, पिछले Ditwah से कितना अलग?",
+  "seoTitle": "Cyclone Kaani: भारत से दूर रहा तूफ़ान, Ditwah से तुलना",
+  "category": "Environment",
+  "date": "2026-12-17",
+  "image": "assets/images/cyclone-kaani-imd-maldives-ditwah-comparison-india.png",
+  "imageCredit": "",
+  "excerpt": "9 दिसंबर 2026 को हिंद महासागर में Kaani गंभीर चक्रवाती तूफ़ान बना। IMD के अनुसार भारत पर भारी बारिश की चेतावनी नहीं थी। पिछले साल के Ditwah से तुलना और मालदीव पर खतरा।",
+  "searchDescription": "Cyclone Kaani क्या है? हिंद महासागर में बना गंभीर चक्रवाती तूफ़ान भारत से क्यों दूर रहा, मालदीव पर खतरा, Ditwah से तुलना और IMD की ताज़ा जानकारी।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "IMD के अनुसार Kaani 9 दिसंबर 2026 को गंभीर चक्रवाती तूफ़ान बना, हिंद महासागर के भूमध्यरेखीय इलाके में।",
+   "IMD की 9 दिसंबर की सलाह में भारत के लिए भारी बारिश की चेतावनी नहीं थी; खतरा मुख्य रूप से मालदीव का था।",
+   "ज़ी बिज़नेस के हवाले से IMD ने मालदीव के निचले इलाकों में 1.5 से 2.5 मीटर तक तूफ़ानी उछाल की चेतावनी दी।",
+   "13 दिसंबर 2026 की IMD विज्ञप्ति के अनुसार तूफ़ान कमज़ोर होकर समुद्र में well marked low pressure area बन गया।",
+   "पिछले साल के Ditwah से श्रीलंका में 474 मौतें पुष्ट हुईं और 356 लोग लापता थे (AIR, 3 दिसंबर 2025 तक)।"
+  ],
+  "batch": 314
+ },
+ {
+  "id": "innovation-20261217-bengal-innovates-iit-kharagpur-ai",
+  "slug": "bengal-innovates-iit-kharagpur-ai-startups-seed-funding",
+  "title": "10 AI स्टार्टअप को $1 लाख तक का बीज, पर असली परीक्षा आगे",
+  "seoTitle": "Bengal Innovates: IIT Kharagpur के 10 AI स्टार्टअप कार्यक्रम",
+  "category": "Innovation",
+  "date": "2026-12-17",
+  "image": "assets/images/bengal-innovates-iit-kharagpur-ai-startups-seed-funding.png",
+  "imageCredit": "",
+  "excerpt": "पश्चिम बंगाल सरकार और IIT Kharagpur का Bengal Innovates कार्यक्रम 10 AI स्टार्टअप को इन्क्यूबेट करेगा। अधिकतम $1 लाख का सीड, 12 महीने का मार्गदर्शन और राज्य की चुनौतियों पर काम।",
+  "searchDescription": "Bengal Innovates क्या है? पश्चिम बंगाल और IIT Kharagpur का AI स्टार्टअप कार्यक्रम,  लाख तक के सीड, चयन के दो रास्ते और Y-Point फंड से तुलना।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "एक समाचार रिपोर्ट के अनुसार पश्चिम बंगाल सरकार और IIT Kharagpur का Bengal Innovates 10 AI स्टार्टअप चुनेगा।",
+   "चुनी गई टीमों को 12 महीने की इन्क्यूबेशन, वैश्विक मार्गदर्शन और पायलट के मौके मिलेंगे; सीड अधिकतम  लाख।",
+   "पांच चयन AI की मूल तकनीक पर, पांच राज्य विभागों की चुनौतियों पर: स्वास्थ्य, शिक्षा, कृषि, पानी और शहरी सेवाएं।",
+   "IIT Bombay के Y-Point फंड में ₹250 करोड़; AIR के अनुसार 25-30 स्टार्टअप, अधिकतम ₹15 करोड़ प्रति स्टार्टअप।",
+   "चयन की समय-सीमा और सीड की शर्तें किसी आधिकारिक पेज पर अभी नहीं मिलीं।"
+  ],
+  "batch": 315
+ },
+ {
   "id": "space-20261215-tianwen-2-kamooalewa-sample",
   "slug": "tianwen-2-kamooalewa-asteroid-sample-india",
   "title": "20 मीटर के क्षुद्रग्रह से Tianwen-2 ने लिया नमूना, धरती आना बाकी",
