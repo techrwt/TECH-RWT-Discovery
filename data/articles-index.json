@@ -1,5 +1,51 @@
 [
  {
+  "id": "science-20261220-priapulid-genome-chromosomes",
+  "slug": "priapulid-worm-genome-chromosomes-nature-ecdysozoa",
+  "title": "Priapulid कीड़ों का जीनोम 54 करोड़ साल स्थिर, पर दोहराव भी हुआ",
+  "seoTitle": "Priapulid कीड़े का जीनोम: Nature में 13-14 क्रोमोसोम",
+  "category": "Science",
+  "date": "2026-12-20",
+  "image": "assets/images/priapulid-worm-genome-chromosomes-nature-ecdysozoa.png",
+  "imageCredit": "",
+  "excerpt": "Nature के अध्ययन में priapulid कीड़ों के पहले chromosome-स्तर के जीनोम बने। 45 करोड़ साल अलग होकर भी 8 क्रोमोसोम मेल खाए, पर पूरा जीनोम एक बार दोगुना भी हुआ था।",
+  "searchDescription": "Priapulid कीड़े का जीनोम: Nature अध्ययन में 13 और 14 क्रोमोसोम, 8 एक-से-एक मेल, पूरे जीनोम का दोहराव और कीट-nematode से तुलना, सीमाओं के साथ।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "Nature (16 दिसंबर 2026): priapulid कीड़ों के पहले chromosome-स्तर के जीनोम तैयार हुए।",
+   "H. spinulosus में 13 और P. caudatus में 14 क्रोमोसोम मिले (QMUL)।",
+   "करीब 45 करोड़ साल अलग रहकर भी दोनों के 8 क्रोमोसोम एक-से-एक मेल खाते हैं।",
+   "कीट और nematode की तुलना में priapulid के क्रोमोसोम में कम फेरबदल और जीन-नुकसान दिखा।",
+   "जीनोम एक बार दोगुना हुआ, फिर भी प्रजातियां सिर्फ़ 22; अध्ययन में सिर्फ़ 2 परखी गईं।"
+  ],
+  "batch": 320
+ },
+ {
+  "id": "technology-20261220-epoch-ai-benchmark-reviews",
+  "slug": "epoch-ai-benchmark-reviews-16-flawed-of-36",
+  "title": "Epoch AI ने 36 AI बेंचमार्क परखे: 16 ‘त्रुटिपूर्ण’, 10 ‘सत्यापित’",
+  "seoTitle": "AI बेंचमार्क की जाँच: Epoch के 36 में 16 त्रुटिपूर्ण",
+  "category": "Technology & Future Tech",
+  "date": "2026-12-20",
+  "image": "assets/images/epoch-ai-benchmark-reviews-16-flawed-of-36.png",
+  "imageCredit": "",
+  "excerpt": "Epoch AI के पन्ने पर 36 बेंचमार्क समीक्षाएँ दर्ज हैं: 16 त्रुटिपूर्ण, 10 सत्यापित। सितंबर की 15 की सूची से तुलना, HLE की 46% गलती और भारतीय टीम के लिए अपना टेस्ट।",
+  "searchDescription": "AI बेंचमार्क की जाँच: Epoch AI के 36 में से 16 त्रुटिपूर्ण। HLE में 46% गलती, सितंबर से तुलना और भारतीय टीमों के लिए अपना टेस्ट बनाने का तरीका।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "Epoch AI के पन्ने पर 36 समीक्षाएँ: 16 त्रुटिपूर्ण, 10 सत्यापित और 10 में जानकारी की कमी।",
+   "18 सितंबर 2026 तक 15 में 9 त्रुटिपूर्ण थे; अब हिस्सा 60% से घटकर करीब 44% है (मेरी गणना)।",
+   "HLE के 48 जाँचे सवालों में 22 (46%) में गलती मिली; यह 20% की सीमा से करीब 2.3 गुना है।",
+   "Terminal-Bench पर ऑडिटर 45.5% कार्य टूटे बताता है, योगदानकर्ता 3% से कम रन प्रभावित (Digg)।",
+   "Hamel Husain (17 दिसंबर 2026): किसी और का अंक देखकर मॉडल मत चुनिए, अपना टेस्ट बनाइए।"
+  ],
+  "batch": 321
+ },
+ {
   "id": "science-20261219-taxol-tobacco-plant-pathway",
   "slug": "paclitaxel-taxol-tobacco-plant-biosynthesis-yew-india",
   "title": "500 गुना ज़्यादा टैक्सोल बना तंबाकू-रिश्तेदार पौधे में, खेत दूर",
