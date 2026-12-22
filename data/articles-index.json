@@ -1,5 +1,51 @@
 [
  {
+  "id": "space-20261222-starship-flight-16-ship-43",
+  "slug": "starship-flight-16-super-heavy-booster-23-ship-43",
+  "title": "Starship पूरा कब लौटेगा? बूस्टर पकड़ा गया, Ship 43 की बारी",
+  "seoTitle": "Starship Flight 16: बूस्टर कैच सफल, Ship 43 कब लौटेगा?",
+  "category": "Space & ISRO",
+  "date": "2026-12-22",
+  "image": "assets/images/starship-flight-16-super-heavy-booster-23-ship-43.png",
+  "imageCredit": "",
+  "excerpt": "Starship Flight 16 का बूस्टर टावर पर पकड़ा गया है और Ship 43 की पकड़ बाकी है। भारतीय समय की तालिका, पूरी वापसी का मतलब और ISRO के NGLV पर इसका असर।",
+  "searchDescription": "Starship Flight 16 में बूस्टर कैच सफल, Ship 43 की कोशिश बाकी। भारतीय समय की तालिका, पूरी वापसी का मतलब और ISRO के NGLV से तुलना पढ़ें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Flight 16 की उड़ान 22 दिसंबर 2026 को तड़के 2:44 बजे (IST) शुरू हुई और बूस्टर टावर पर पकड़ा गया।",
+   "Ship 43 ने 24 Starlink V3 उपग्रह छोड़े; उसकी टावर-पकड़ 23 दिसंबर को रात करीब 1:16 बजे तय है।",
+   "दोनों चरण पकड़े गए तो कक्षा तक जाने वाली किसी रॉकेट-प्रणाली की यह पहली पूरी वापसी होगी।",
+   "ISRO के NGLV में लौटने वाला पहला चरण, 30 टन क्षमता और ₹8,240 करोड़ की मंज़ूरी शामिल है।",
+   "LME-1100 के गैस जनरेटर का परीक्षण हो चुका है; पूरा इंजन 2027 के मध्य का लक्ष्य है।"
+  ],
+  "batch": 322
+ },
+ {
+  "id": "innovation-20261222-iit-madras-desalination-pilot",
+  "slug": "iit-madras-thermal-desalination-vacuum-flash-pilot",
+  "title": "समुद्री पानी 10-15 ppm तक साफ़, पर ₹8 लागत अभी अनुमान",
+  "seoTitle": "IIT मद्रास डिसेलिनेशन सिस्टम: 15 लीटर प्रति घंटा",
+  "category": "Innovation",
+  "date": "2026-12-22",
+  "image": "assets/images/iit-madras-thermal-desalination-vacuum-flash-pilot.png",
+  "imageCredit": "",
+  "excerpt": "IIT मद्रास के पायलट ने समुद्री पानी से हर घंटे 15 लीटर आसुत जल बनाया। ₹8 प्रति घन मीटर की लागत अभी अनुमान है। जानिए क्या मापा गया और क्या परखना बाकी है।",
+  "searchDescription": "IIT मद्रास का थर्मल डिसेलिनेशन सिस्टम समुद्री पानी से 15 लीटर प्रति घंटा आसुत जल बनाता है। ₹8 लागत के दावे की जाँच और बाकी सवाल समझिए।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": false,
+  "keyPoints": [
+   "IIT मद्रास की पायलट इकाई ने 21 दिसंबर 2026 की घोषणा के अनुसार 15 लीटर प्रति घंटा पानी बनाया।",
+   "36,000 ppm वाले समुद्री पानी से मिले आसुत जल में घुले ठोस 10-15 ppm रहे।",
+   "₹8 प्रति घन मीटर ग्रिड पर बड़े पैमाने का अनुमान है, मापी हुई लागत नहीं।",
+   "वैक्यूम फ्लैश कक्ष, गैस्केट वाला प्लेट हीट एक्सचेंजर और इजेक्टर इस डिज़ाइन के मुख्य हिस्से हैं।",
+   "इकाई को बड़ा करना और वास्तविक हालात में परखना अभी बाकी है।"
+  ],
+  "batch": 323
+ },
+ {
   "id": "science-20261220-priapulid-genome-chromosomes",
   "slug": "priapulid-worm-genome-chromosomes-nature-ecdysozoa",
   "title": "Priapulid कीड़ों का जीनोम 54 करोड़ साल स्थिर, पर दोहराव भी हुआ",

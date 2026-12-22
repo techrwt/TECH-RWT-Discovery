@@ -7,6 +7,22 @@
     <language>hi</language>
     <atom:link href="https://techrawatdiscovery.sbs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Starship पूरा कब लौटेगा? बूस्टर पकड़ा गया, Ship 43 की बारी</title>
+      <link>https://techrawatdiscovery.sbs/articles/starship-flight-16-super-heavy-booster-23-ship-43.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/starship-flight-16-super-heavy-booster-23-ship-43.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Space &amp; ISRO</category>
+      <description>Starship Flight 16 में बूस्टर कैच सफल, Ship 43 की कोशिश बाकी। भारतीय समय की तालिका, पूरी वापसी का मतलब और ISRO के NGLV से तुलना पढ़ें।</description>
+    </item>
+    <item>
+      <title>समुद्री पानी 10-15 ppm तक साफ़, पर ₹8 लागत अभी अनुमान</title>
+      <link>https://techrawatdiscovery.sbs/articles/iit-madras-thermal-desalination-vacuum-flash-pilot.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/iit-madras-thermal-desalination-vacuum-flash-pilot.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <description>IIT मद्रास का थर्मल डिसेलिनेशन सिस्टम समुद्री पानी से 15 लीटर प्रति घंटा आसुत जल बनाता है। ₹8 लागत के दावे की जाँच और बाकी सवाल समझिए।</description>
+    </item>
+    <item>
       <title>Priapulid कीड़ों का जीनोम 54 करोड़ साल स्थिर, पर दोहराव भी हुआ</title>
       <link>https://techrawatdiscovery.sbs/articles/priapulid-worm-genome-chromosomes-nature-ecdysozoa.html</link>
       <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/priapulid-worm-genome-chromosomes-nature-ecdysozoa.html</guid>
@@ -229,22 +245,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <category>Science</category>
       <description>विलुप्त विशाल क्रेन (Grus primigenia) पर Royal Society Open Science का DNA अध्ययन: 18 हड्डियाँ कॉमन क्रेन निकलीं। सारस से रिश्ता और सीमाएँ।</description>
-    </item>
-    <item>
-      <title>Gaia DR4 में 1.5 ट्रिलियन माप: 2.8 अरब पिंड, 26 सुप्त ब्लैक होल</title>
-      <link>https://techrawatdiscovery.sbs/articles/gaia-dr4-milky-way-map-dormant-black-holes.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/gaia-dr4-milky-way-map-dormant-black-holes.html</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Space &amp; ISRO</category>
-      <description>Gaia DR4 क्या है और कैसे काम करता है? 1.5 ट्रिलियन माप, पैरालैक्स, 26 सुप्त ब्लैक होल और ग्रहों की गिनती, भारत के पाठकों के लिए एक जगह।</description>
-    </item>
-    <item>
-      <title>Qwen4-35B-A3B: नाम में 35B, डिस्क पर 56.8B, चलता सिर्फ़ 3B</title>
-      <link>https://techrawatdiscovery.sbs/articles/qwen4-35b-a3b-open-weights-memory-benchmark-india.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/qwen4-35b-a3b-open-weights-memory-benchmark-india.html</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Technology &amp; Future Tech</category>
-      <description>Qwen4-35B-A3B क्या है? 35B नाम, 56.8B फ़ाइल, 3B सक्रिय। Qwen3.8 से तुलना, 24 GB मेमोरी का हिसाब, स्वतंत्र बेंचमार्क और भारतीय डेवलपर के लिए मतलब।</description>
     </item>
   </channel>
 </rss>
