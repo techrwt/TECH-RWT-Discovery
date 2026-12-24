@@ -1,5 +1,74 @@
 [
  {
+  "id": "environment-20261224-delhi-ncr-pm25-annual-average-2016-2026",
+  "slug": "delhi-ncr-pm25-annual-average-2016-2026-lok-sabha",
+  "title": "दिल्ली-NCR का PM2.5 औसत 2016 से 39% कम, पर आंकड़े अधूरे",
+  "seoTitle": "दिल्ली-NCR PM2.5 औसत: 2016 बनाम 2026 का हिसाब",
+  "category": "Environment",
+  "date": "2026-12-24",
+  "image": "assets/images/delhi-ncr-pm25-annual-average-2016-2026-lok-sabha.png",
+  "imageCredit": "",
+  "excerpt": "लोकसभा में दिए जवाब के अनुसार दिल्ली-NCR का PM2.5 सालाना औसत 2016 के 130.91 से 2026 में 79.68 हुआ। पर यह मानक का दोगुना है और सर्दी के आंकड़े अलग कहानी कहते हैं।",
+  "searchDescription": "दिल्ली-NCR का PM2.5 औसत 2016 के 130.91 से 79.68 पर आया। तीन भ्रम, 2021-2025 के आंकड़े, सर्दी की तस्वीर और 127 केंद्रों की तुलना की सीमा पढ़ें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "लोकसभा (21 दिसंबर 2026): PM2.5 का सालाना औसत 2016 के 130.91 से 2026 में 79.68 µg/m³ हुआ।",
+   "PM10 का औसत 284.56 से 182.11 µg/m³ रहा; 2026 का आंकड़ा 16 दिसंबर तक का है।",
+   "गिरावट करीब 39% है, फिर भी 79.68 सालाना मानक 40 µg/m³ का लगभग दोगुना है।",
+   "उसी दिन के जवाब में दिल्ली का औसत 2021 में 105 और 2025 में 97 था (Deccan Herald)।",
+   "NCR में केंद्र 84 से 127 हुए; जवाब में आंकड़ों का केंद्र-समूह नहीं बताया गया (PIB)।"
+  ],
+  "batch": 325
+ },
+ {
+  "id": "science-20261224-time-crystal-synchronization-chip",
+  "slug": "time-crystal-synchronization-chip",
+  "title": "तीन टाइम क्रिस्टल एक लय में कैसे आए?",
+  "seoTitle": "टाइम क्रिस्टल: चिप पर तीन की साझा लय कैसे बनी?",
+  "category": "Science",
+  "date": "2026-12-24",
+  "image": "assets/images/time-crystal-synchronization-chip.png",
+  "imageCredit": "",
+  "excerpt": "Nature Communications के नए प्रयोग में चिप पर बने तीन टाइम क्रिस्टल एक साझा आवृत्ति में आए। जानिए एक्साइटॉन-पोलरिटॉन, उनके बीच संपर्क और तेज़ संकेत स्रोत बनने की संभावनाएँ अभी कितनी दूर हैं।",
+  "searchDescription": "टाइम क्रिस्टल चिप पर कैसे तालमेल बनाते हैं? Nature Communications के प्रयोग में तीन इकाइयों की साझा GHz लय, लेज़र नियंत्रण और तकनीकी सीमाएँ समझें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Nature Communications में 21 दिसंबर 2026 को तीन टाइम क्रिस्टलों के तालमेल का अध्ययन प्रकाशित हुआ।",
+   "गैलियम आर्सेनाइड चिप के एक्साइटॉन-पोलरिटॉन फंदे 10 GHz से अधिक आवृत्ति पर दोलित हुए।",
+   "लेज़र शक्ति से पड़ोसी क्रिस्टलों के pseudospin की समानांतर या विपरीत दिशा बदली जा सकी।",
+   "सुसंगत और dissipative युग्मन ने पास और दूर रखे फंदों के बीच तालमेल में भूमिका निभाई।",
+   "यह प्रयोगशाला प्रदर्शन है; बड़े नेटवर्क, स्थिरता और व्यावहारिक घड़ी बनना अभी बाकी है।"
+  ],
+  "batch": 326
+ },
+ {
+  "id": "space-20261224-iss-cooling-loop-pump",
+  "slug": "iss-cooling-loop-ammonia-pump-spacewalk-anil-menon",
+  "title": "ISS का कूलिंग पंप बंद, पर स्टेशन सुरक्षित कैसे?",
+  "seoTitle": "ISS Cooling Loop: पंप बंद, स्टेशन सुरक्षित कैसे?",
+  "category": "Space & ISRO",
+  "date": "2026-12-24",
+  "image": "assets/images/iss-cooling-loop-ammonia-pump-spacewalk-anil-menon.png",
+  "imageCredit": "",
+  "excerpt": "ISS का एक बाहरी अमोनिया कूलिंग लूप बंद होने के बाद NASA ने Anil Menon और Joshua Kutryk की spacewalk तय की है। समझिए पंप, रेडिएटर, बैकअप और भारत के BAS के लिए इसका सबक।",
+  "searchDescription": "ISS का कूलिंग लूप क्यों बंद हुआ? NASA की spacewalk, अमोनिया पंप और रेडिएटर का काम, Loop A का बैकअप और भारत के BAS के लिए तकनीकी सबक जानें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "NASA Media Advisory के अनुसार Loop B 21 दिसंबर 2026 को बंद हुआ; IST समय नहीं दिया गया।",
+   "24 दिसंबर 2026 को शाम 6 बजे IST पर Anil Menon और Joshua Kutryk की spacewalk नियोजित है।",
+   "अंतरिक्षयात्री पहली spacewalk में खराब पंप अलग कर spare pump लगाने की तैयारी करेंगे।",
+   "26 दिसंबर 2026 को शाम 6 बजे IST दूसरी spacewalk प्रस्तावित; 29 दिसंबर को तीसरी संभव, समय नहीं।",
+   "भारत के Gaganyaan और BAS-01 में भी ताप व नमी नियंत्रण मानव-सुरक्षा की अहम उप-प्रणाली है।"
+  ],
+  "batch": 327
+ },
+ {
   "id": "space-20261223-nasa-terra-mission-ends",
   "slug": "nasa-terra-satellite-mission-ends-stubble-fire-india",
   "title": "27 साल बाद NASA का Terra रिटायर: सुबह की आग कौन देखेगा?",
