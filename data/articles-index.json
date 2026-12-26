@@ -1,5 +1,74 @@
 [
  {
+  "id": "science-20261226-oxide-gas-sensor-isomers",
+  "slug": "oxide-gas-sensor-butylamine-isomer-detection",
+  "title": "कृत्रिम नाक, पर नमी में पहचान क्यों टूटती है?",
+  "seoTitle": "कृत्रिम नाक सेंसर: गैस के अणुओं की पहचान और सीमाएँ",
+  "category": "Science",
+  "date": "2026-12-26",
+  "image": "assets/images/oxide-gas-sensor-butylamine-isomer-detection.png",
+  "imageCredit": "",
+  "excerpt": "Nature Communications के नए प्रयोग में ZnO-MgO सतह ने तीन ब्यूटाइलअमीन गैसों की पहचान बेहतर की। लेकिन नमी और 400°C पर रीसेट की जरूरत इसे अभी प्रयोगशाला तक सीमित रखती है।",
+  "searchDescription": "कृत्रिम नाक जैसा गैस सेंसर तीन ब्यूटाइलअमीन अणुओं को कैसे अलग करता है? Nature अध्ययन के नतीजे, नमी की सीमा और भारत में संभावित उपयोग जानें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Nature Communications (24 दिसंबर 2026): ZnO-MgO सतह ने तीन ब्यूटाइलअमीन समावयवियों में फर्क दिखाया।",
+   "MgO ने मजबूत अम्ल-क्षार आकर्षण घटाया, जिससे कमजोर वान डर वाल्स बलों का अंतर उभरा।",
+   "50, 300 और 600 ppm पर कुल 45 प्रयोगात्मक माप किए गए; हर स्थिति में पांच दोहराव थे।",
+   "लगभग 40% नमी पर पहचान का अंतर मिटा; 60% पर सेंसर का आधार संकेत बहकने लगा।",
+   "हर माप के बाद 400°C पर सेंसर रीफ्रेश करना पड़ा; यह अभी तैयार पोर्टेबल उपकरण नहीं है।"
+  ],
+  "batch": 331
+ },
+ {
+  "id": "innovation-20261226-oral-cancer-saliva-test",
+  "slug": "oral-cancer-saliva-test-iit-indore-62-study",
+  "title": "62 लोगों के नमूनों से लार में मिले मुंह के कैंसर के संकेत",
+  "seoTitle": "IIT Indore लार टेस्ट: 62 लोगों का कैंसर अध्ययन",
+  "category": "Innovation",
+  "date": "2026-12-26",
+  "image": "assets/images/oral-cancer-saliva-test-iit-indore-62-study.png",
+  "imageCredit": "",
+  "excerpt": "IIT Indore की लार-स्वैब तकनीक को 17 दिसंबर 2026 को पेटेंट मिला। 62 लोगों के अध्ययन में कैंसर और कैंसर-पूर्व स्थिति के जैविक संकेत मिले, लेकिन जांच-किट और बड़े क्लिनिकल परीक्षण अभी बाकी हैं।",
+  "searchDescription": "IIT Indore के लार-स्वैब कैंसर टेस्ट को पेटेंट मिला। 62 लोगों के अध्ययन, AUC के सही अर्थ, भारत में मुंह के कैंसर और किट की बाकी कसौटियों को समझें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "IIT Indore की मौखिक कैंसर biomarker तकनीक को 17 दिसंबर 2026 को भारतीय पेटेंट मिला।",
+   "British Journal of Cancer अध्ययन में 62 लोग थे: 15 OSCC, 20 OSMF और 27 स्वस्थ प्रतिभागी।",
+   "संयुक्त biomarker पैनल ने OSMF और OSCC में वर्गीकरण के लिए AUC ≥0.96 हासिल किया।",
+   "AUC को सीधे 96% जांच-सटीकता नहीं कहा जा सकता; बड़े स्वतंत्र परीक्षण जरूरी हैं।",
+   "5-20 मिनट की किट अभी विकास का लक्ष्य है, बाजार में उपलब्ध जांच नहीं।"
+  ],
+  "batch": 332
+ },
+ {
+  "id": "technology-20261226-anacron-backdoor",
+  "slug": "anacron-backdoor-debian-ubuntu-affected-versions",
+  "title": "Anacron में छिपा backdoor: 2.3-46 से 2.3-53 तक का जोखिम",
+  "seoTitle": "Anacron Backdoor: Debian और Ubuntu के प्रभावित संस्करण",
+  "category": "Technology & Future Tech",
+  "date": "2026-12-26",
+  "image": "assets/images/anacron-backdoor-debian-ubuntu-affected-versions.png",
+  "imageCredit": "",
+  "excerpt": "Google Security ने Debian के Anacron पैकेज में छिपा backdoor पाया, जो खास शर्तों पर स्थानीय उपयोगकर्ता को root अधिकार दे सकता था। जानिए प्रभावित संस्करण, Ubuntu का सुधार और Linux प्रशासकों की जाँच।",
+  "searchDescription": "Anacron backdoor ने Debian 2.3-46 से 2.3-53 और Ubuntu 26.10 को प्रभावित किया। CVE-2026-159651, सुरक्षित संस्करण और अपडेट का तरीका जानें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Google Security ने Anacron के Debian पैकेजों में छिपा backdoor खोजा।",
+   "Anacron 2.3-46 से 2.3-53 प्रभावित; Ubuntu 26.10 का 2.3-50ubuntu1 भी शामिल था।",
+   "Debian 12 और 13 प्रभावित नहीं; Debian testing/unstable में 2.3-53.1 सुधार है।",
+   "Ubuntu 26.10 के लिए 2.3-50ubuntu1.1 जारी; Ubuntu के सूचीबद्ध LTS संस्करण प्रभावित नहीं।",
+   "मूल payload की पहचान और वास्तविक हमलों में इस्तेमाल की पुष्टि सार्वजनिक नहीं हुई।"
+  ],
+  "batch": 333
+ },
+ {
   "id": "technology-20261225-india-ai-consultation",
   "slug": "india-ai-regulation-consultation-26-questions",
   "title": "26 सवालों से खुली AI नियमों की बहस, कानून अभी तय नहीं",

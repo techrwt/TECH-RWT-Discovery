@@ -7,6 +7,30 @@
     <language>hi</language>
     <atom:link href="https://techrawatdiscovery.sbs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>कृत्रिम नाक, पर नमी में पहचान क्यों टूटती है?</title>
+      <link>https://techrawatdiscovery.sbs/articles/oxide-gas-sensor-butylamine-isomer-detection.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/oxide-gas-sensor-butylamine-isomer-detection.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Science</category>
+      <description>कृत्रिम नाक जैसा गैस सेंसर तीन ब्यूटाइलअमीन अणुओं को कैसे अलग करता है? Nature अध्ययन के नतीजे, नमी की सीमा और भारत में संभावित उपयोग जानें।</description>
+    </item>
+    <item>
+      <title>62 लोगों के नमूनों से लार में मिले मुंह के कैंसर के संकेत</title>
+      <link>https://techrawatdiscovery.sbs/articles/oral-cancer-saliva-test-iit-indore-62-study.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/oral-cancer-saliva-test-iit-indore-62-study.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <description>IIT Indore के लार-स्वैब कैंसर टेस्ट को पेटेंट मिला। 62 लोगों के अध्ययन, AUC के सही अर्थ, भारत में मुंह के कैंसर और किट की बाकी कसौटियों को समझें।</description>
+    </item>
+    <item>
+      <title>Anacron में छिपा backdoor: 2.3-46 से 2.3-53 तक का जोखिम</title>
+      <link>https://techrawatdiscovery.sbs/articles/anacron-backdoor-debian-ubuntu-affected-versions.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/anacron-backdoor-debian-ubuntu-affected-versions.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Technology &amp; Future Tech</category>
+      <description>Anacron backdoor ने Debian 2.3-46 से 2.3-53 और Ubuntu 26.10 को प्रभावित किया। CVE-2026-159651, सुरक्षित संस्करण और अपडेट का तरीका जानें।</description>
+    </item>
+    <item>
       <title>26 सवालों से खुली AI नियमों की बहस, कानून अभी तय नहीं</title>
       <link>https://techrawatdiscovery.sbs/articles/india-ai-regulation-consultation-26-questions.html</link>
       <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/india-ai-regulation-consultation-26-questions.html</guid>
@@ -221,30 +245,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>Innovation</category>
       <description>सामग्री जाँच तकनीक: AtomCrest को ₹10 करोड़ प्री-सीड मिला। लैब जाँच से फ़र्क, Makr Microsystems से तुलना और जो अभी साबित नहीं हुआ, पढ़ें।</description>
-    </item>
-    <item>
-      <title>क्या रोशनी बदलने से स्पिरुलिना का B12 असली बन सकता है?</title>
-      <link>https://techrawatdiscovery.sbs/articles/spirulina-vitamin-b12-light-photobioreactor-india.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/spirulina-vitamin-b12-light-photobioreactor-india.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Science</category>
-      <description>स्पिरुलिना विटामिन B12: रोशनी बदलकर 98% सक्रिय B12, 1.64 µg/100g। असली बनाम छद्म B12, प्रयोग का तरीका, सीमाएँ और भारत में B12 की कमी।</description>
-    </item>
-    <item>
-      <title>चार्ज-नुकसान लगभग 75% कम: Bismuth sulfide ने टाला सोलर का पुराना बंधन</title>
-      <link>https://techrawatdiscovery.sbs/articles/bismuth-sulfide-solar-semiconductor-75-percent.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/bismuth-sulfide-solar-semiconductor-75-percent.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Science</category>
-      <description>Bismuth sulfide सोलर सेमीकंडक्टर: Nature अध्ययन में चार्ज-नुकसान लगभग 75% कम। पुराना नियम क्या था, क्या बदला और भारत के सोलर के लिए मतलब।</description>
-    </item>
-    <item>
-      <title>Vikram-1 की दूसरी उड़ान: HEX20 का NILA III और OhmSpace का इंजन</title>
-      <link>https://techrawatdiscovery.sbs/articles/vikram-1-second-launch-hex20-nila-iii-ohmspace.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/vikram-1-second-launch-hex20-nila-iii-ohmspace.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Space &amp; ISRO</category>
-      <description>Vikram-1 की दूसरी उड़ान में HEX20 का NILA III और OhmSpace का रेज़िस्टोजेट जाएगा। 8U डिप्लॉयर, SpaceX से बदलाव और तारीख़ पर खुले सवाल पढ़ें।</description>
     </item>
   </channel>
 </rss>
