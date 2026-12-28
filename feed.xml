@@ -7,6 +7,46 @@
     <language>hi</language>
     <atom:link href="https://techrawatdiscovery.sbs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>केंचुओं की DNA पहचान में भारत इतना पीछे क्यों है?</title>
+      <link>https://techrawatdiscovery.sbs/articles/indian-earthworm-dna-barcode-gap.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/indian-earthworm-dna-barcode-gap.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Science</category>
+      <description>भारत की 497 केंचुआ प्रजातियों में सिर्फ 144 के DNA रिकॉर्ड मिले। DNA barcoding कैसे काम करती है, तीन परिवारों में कमी और खेती से इसका संबंध समझें।</description>
+    </item>
+    <item>
+      <title>Gaganyaan की वापसी, पर समुद्र में सीधा रहना भी जरूरी</title>
+      <link>https://techrawatdiscovery.sbs/articles/gaganyaan-splashdown-parachute-uprighting-floats.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/gaganyaan-splashdown-parachute-uprighting-floats.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Space &amp; ISRO</category>
+      <description>Gaganyaan recovery में दो-चरणीय पैराशूट और छह फ्लोट वाला CMUS क्या करते हैं? ISRO के दिसंबर 2026 परीक्षण, 220 bar circuits और बाकी कसौटियाँ समझें।</description>
+    </item>
+    <item>
+      <title>8 परतों वाली HBM4E: 32GB मेमोरी से AI चिप को क्या मिलेगा?</title>
+      <link>https://techrawatdiscovery.sbs/articles/sk-hynix-hbm4e-32gb-8-high-mass-production.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/sk-hynix-hbm4e-32gb-8-high-mass-production.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Technology &amp; Future Tech</category>
+      <description>HBM4E क्या है? SK hynix की 8-परत 32GB AI मेमोरी, 16Gbps प्रति पिन, 20% दक्षता दावा, ग्राहक qualification और भारत के सेमीकंडक्टर उद्योग पर असर जानें।</description>
+    </item>
+    <item>
+      <title>500 नए स्टार्टअप का लक्ष्य: IIT Bombay की लैब से बाज़ार तक की योजना</title>
+      <link>https://techrawatdiscovery.sbs/articles/iit-bombay-500-startups-2030-lab-to-market.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/iit-bombay-500-startups-2030-lab-to-market.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <description>IIT Bombay का 2030 तक 500 स्टार्टअप का लक्ष्य, ₹500 करोड़ seed fund और NITI IRTS स्कोर समझें। जानें शोध को उत्पाद और ग्राहक तक पहुँचाने की चुनौती।</description>
+    </item>
+    <item>
+      <title>कितनी बिजली बन रही है? 51.69 GW की बढ़त का सही अर्थ</title>
+      <link>https://techrawatdiscovery.sbs/articles/india-renewable-energy-capacity-2026-growth-grid.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/india-renewable-energy-capacity-2026-growth-grid.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Environment</category>
+      <description>भारत की नवीकरणीय ऊर्जा क्षमता नवंबर 2026 में 309.70 GW पहुँची। 51.69 GW की नई बढ़त, 55.94% गैर-जीवाश्म हिस्से और ग्रिड की चुनौतियाँ समझें।</description>
+    </item>
+    <item>
       <title>कृत्रिम नाक, पर नमी में पहचान क्यों टूटती है?</title>
       <link>https://techrawatdiscovery.sbs/articles/oxide-gas-sensor-butylamine-isomer-detection.html</link>
       <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/oxide-gas-sensor-butylamine-isomer-detection.html</guid>
@@ -205,46 +245,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <category>Environment</category>
       <description>2027 सबसे गर्म साल होगा? Met Office का 1.70°C अनुमान, 2024 के रिकॉर्ड से तुलना, El Niño की भूमिका, पेरिस लक्ष्य और भारत की गर्मी पर असर पढ़ें।</description>
-    </item>
-    <item>
-      <title>Tata-Intel MoU, पर Dholera फैब की नई तस्वीर: 90nm और 2028</title>
-      <link>https://techrawatdiscovery.sbs/articles/tata-intel-mou-dholera-fab-90nm-2028-india.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/tata-intel-mou-dholera-fab-90nm-2028-india.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Technology &amp; Future Tech</category>
-      <description>Tata-Intel MoU क्या है, Dholera फैब कब चालू होगा, 90 नैनोमीटर का मतलब क्या है और 50% सब्सिडी से कितनी राहत मिलती है? जानिए पूरी तस्वीर।</description>
-    </item>
-    <item>
-      <title>Higgs के दुर्लभ क्षय का सबूत मज़बूत, पर खोज अभी पक्की नहीं</title>
-      <link>https://techrawatdiscovery.sbs/articles/higgs-boson-muon-decay-atlas-evidence-cern.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/higgs-boson-muon-decay-atlas-evidence-cern.html</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Science</category>
-      <description>Higgs boson के म्यूऑन क्षय पर CERN ATLAS को 4.3 सिग्मा सबूत। सिग्मा का मतलब, 2020 से अब तक का सफ़र, नतीजे की सीमाएँ और भारत की भूमिका।</description>
-    </item>
-    <item>
-      <title>क्वांटम कंप्यूटर अभी दूर, पर RBI पैनल चाहता है बैंक 2029 तक तैयार हों</title>
-      <link>https://techrawatdiscovery.sbs/articles/rbi-q-safe-post-quantum-cryptography-banks-2029.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/rbi-q-safe-post-quantum-cryptography-banks-2029.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Technology &amp; Future Tech</category>
-      <description>पोस्ट-क्वांटम क्रिप्टोग्राफी क्या है, RBI Q-SAFE रिपोर्ट में बैंकों के लिए 2029 का रोडमैप क्या है और UPI ग्राहकों पर इसका क्या असर होगा।</description>
-    </item>
-    <item>
-      <title>344 से 130: दिल्ली का AQI गिरा, विशेषज्ञ बोले तेज़ हवा</title>
-      <link>https://techrawatdiscovery.sbs/articles/delhi-aqi-130-ventilation-index-strong-winds-december-2026.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/delhi-aqi-130-ventilation-index-strong-winds-december-2026.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Environment</category>
-      <description>दिल्ली AQI 344 से 130 पर कैसे आया? तेज़ उत्तर-पश्चिमी हवा, वेंटिलेशन इंडेक्स की 6,000 वाली रेखा और स्रोतों की हिस्सेदारी का हिसाब, तारीख़ों के साथ।</description>
-    </item>
-    <item>
-      <title>AtomCrest को ₹10 करोड़ मिले: प्लाज़्मा और AI से सामग्री की जाँच</title>
-      <link>https://techrawatdiscovery.sbs/articles/atomcrest-cold-plasma-ai-material-inspection-pre-seed.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/atomcrest-cold-plasma-ai-material-inspection-pre-seed.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Innovation</category>
-      <description>सामग्री जाँच तकनीक: AtomCrest को ₹10 करोड़ प्री-सीड मिला। लैब जाँच से फ़र्क, Makr Microsystems से तुलना और जो अभी साबित नहीं हुआ, पढ़ें।</description>
     </item>
   </channel>
 </rss>
