@@ -46,6 +46,29 @@
   "batch": 344
  },
  {
+  "id": "innovation-20261230-minus-zero-shutdown",
+  "slug": "minus-zero-shutdown-self-driving-deeptech-india",
+  "title": "Minus Zero बंद: 5 साल की Self-Driving तकनीक कारोबार क्यों न बनी?",
+  "seoTitle": "Minus Zero: Self-Driving Startup क्यों बंद हुई?",
+  "category": "Innovation",
+  "date": "2026-12-30",
+  "image": "assets/images/minus-zero-shutdown-self-driving-deeptech-india.png",
+  "imageCredit": "",
+  "excerpt": "बेंगलुरु की Minus Zero ने पाँच साल तक भारतीय सड़कों के लिए self-driving तकनीक बनाई। zPod प्रदर्शन और सड़क परीक्षण के बावजूद ग्राहक, पूंजी और बाजार की तैयारी का अंतर कारोबार को टिकाऊ नहीं बना सका।",
+  "searchDescription": "Minus Zero क्यों बंद हुई? zPod का प्रदर्शन, $3 million funding, Ashok Leyland साझेदारी और self-driving तकनीक को कारोबार में बदलने की चुनौतियाँ समझें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "Minus Zero ने पाँच साल में लगभग $3 million जुटाए और करीब 20 लोगों की टीम बनाई।",
+   "zPod का कैंपस प्रदर्शन 2023 में हुआ; 2025 में सार्वजनिक सड़कों पर निगरानी के तहत परीक्षण हुए।",
+   "कंपनी ने मार्च 2024 में Ashok Leyland के साथ स्वचालित ट्रक तकनीक पर साझेदारी की।",
+   "संस्थापक के अनुसार शुरुआती भुगतान करने वाले ग्राहक और व्यावसायिक मांग देर से स्पष्ट हुई।",
+   "Minus Zero कुछ तकनीक open source करने की योजना बना रही है; सामग्री और तारीख़ घोषित नहीं।"
+  ],
+  "batch": 345
+ },
+ {
   "id": "science-20261229-ds-tucanae-atmosphere",
   "slug": "ds-tucanae-magnetic-atmosphere-escape",
   "title": "तारे की ओर गैस बहती दिखी, पर वजह अभी तय नहीं",
