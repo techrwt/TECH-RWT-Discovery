@@ -7,6 +7,14 @@
     <language>hi</language>
     <atom:link href="https://techrawatdiscovery.sbs/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>माइक्रोस्कोप की तस्वीर, पर गलती सिर्फ मशीन की नहीं</title>
+      <link>https://techrawatdiscovery.sbs/articles/graphite-atomic-current-mapping-afm-contact.html</link>
+      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/graphite-atomic-current-mapping-afm-contact.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Science</category>
+      <description>ग्रेफाइट की एक ही सतह माइक्रोस्कोप में अलग क्यों दिखती है? KAIST के 531 मानचित्र, C-AFM प्रयोग और भारत की ग्राफीन व चिप अनुसंधान क्षमता पर असर पढ़ें।</description>
+    </item>
+    <item>
       <title>तारे की ओर गैस बहती दिखी, पर वजह अभी तय नहीं</title>
       <link>https://techrawatdiscovery.sbs/articles/ds-tucanae-magnetic-atmosphere-escape.html</link>
       <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/ds-tucanae-magnetic-atmosphere-escape.html</guid>
@@ -237,14 +245,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <category>Space &amp; ISRO</category>
       <description>Metop-SG B1 मौसम उपग्रह क्या है? Ariane 6 से लॉन्च का समय, तापमान और नमी मापने का तरीका और मौसम मॉडल व भारत पर संभावित असर, सीमाओं के साथ।</description>
-    </item>
-    <item>
-      <title>Kaani चक्रवात: भारत से दूर रहा तूफ़ान, पिछले Ditwah से कितना अलग?</title>
-      <link>https://techrawatdiscovery.sbs/articles/cyclone-kaani-imd-maldives-ditwah-comparison-india.html</link>
-      <guid isPermaLink="true">https://techrawatdiscovery.sbs/articles/cyclone-kaani-imd-maldives-ditwah-comparison-india.html</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Environment</category>
-      <description>Cyclone Kaani क्या है? हिंद महासागर में बना गंभीर चक्रवाती तूफ़ान भारत से क्यों दूर रहा, मालदीव पर खतरा, Ditwah से तुलना और IMD की ताज़ा जानकारी।</description>
     </item>
   </channel>
 </rss>
