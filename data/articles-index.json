@@ -23,6 +23,29 @@
   "batch": 343
  },
  {
+  "id": "technology-20270101-dli-110-chip-design",
+  "slug": "india-dli-110-fabless-chip-design-startups",
+  "title": "110 चिप-डिज़ाइन कंपनियाँ: DLI योजना किस मोड़ पर?",
+  "seoTitle": "DLI योजना: 110 चिप-डिज़ाइन स्टार्टअप को मदद",
+  "category": "Technology & Future Tech",
+  "date": "2027-01-01",
+  "image": "assets/images/india-dli-110-fabless-chip-design-startups.png",
+  "imageCredit": "",
+  "excerpt": "₹1,000 करोड़ की DLI योजना के तहत 110 fabless chip-design startups और MSMEs को उन्नत डिजाइन टूल तक पहुँच में मदद मिली। जानें यह सहायता क्या देती है और तैयार चिपों की गिनती क्यों अलग है।",
+  "searchDescription": "DLI योजना के तहत 110 fabless chip-design कंपनियों को डिजाइन टूल तक मदद मिली। EDA, वित्तीय प्रोत्साहन, tape-out और भारत की चिप क्षमता का अर्थ समझें।",
+  "author": "TECH RWT Discovery",
+  "featured": false,
+  "trending": true,
+  "keyPoints": [
+   "MeitY के अनुसार, ₹1,000 करोड़ की DLI योजना में 110 fabless startups और MSMEs को डिजाइन टूल तक मदद मिली।",
+   "110 का आँकड़ा टूल पहुँच पाने वाली कंपनियों का है, तैयार चिपों या फैक्टरियों का नहीं।",
+   "Product Design Incentive में पात्र खर्च का 50% तक, अधिकतम ₹15 करोड़ प्रति आवेदन मिल सकता है।",
+   "Deployment Incentive में पाँच साल तक शुद्ध बिक्री का 6% से 4%, अधिकतम ₹30 करोड़ तक है।",
+   "PIB के जनवरी 2026 snapshot में 24 परियोजनाएँ, 16 tape-outs और छह ASIC चिपें दर्ज थीं।"
+  ],
+  "batch": 344
+ },
+ {
   "id": "science-20261229-ds-tucanae-atmosphere",
   "slug": "ds-tucanae-magnetic-atmosphere-escape",
   "title": "तारे की ओर गैस बहती दिखी, पर वजह अभी तय नहीं",
